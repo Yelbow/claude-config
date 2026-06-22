@@ -1,0 +1,447 @@
+ Image slsk-batchdl-sldl Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 502B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.33kB done
+#2 DONE 0.2s
+
+#3 [internal] load metadata for ghcr.io/linuxserver/baseimage-alpine:3.20
+#3 DONE 1.2s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [base 1/1] FROM ghcr.io/linuxserver/baseimage-alpine:3.20@sha256:37c85bdd640fd71bf95221f8a8c8cffb151cd91ae114e9917a690a4e702344c3
+#6 resolve ghcr.io/linuxserver/baseimage-alpine:3.20@sha256:37c85bdd640fd71bf95221f8a8c8cffb151cd91ae114e9917a690a4e702344c3
+#6 resolve ghcr.io/linuxserver/baseimage-alpine:3.20@sha256:37c85bdd640fd71bf95221f8a8c8cffb151cd91ae114e9917a690a4e702344c3 0.3s done
+#6 DONE 0.3s
+
+#5 [internal] load build context
+#5 transferring context: 2.43MB 0.0s done
+#5 DONE 0.2s
+
+#7 [build 1/4] RUN   echo "**** install build packages ****" &&   apk --no-cache add     binutils-gold      openssl     zlib     libstdc++     dotnet6-sdk
+#7 CACHED
+
+#8 [build 2/4] WORKDIR /app
+#8 CACHED
+
+#9 [build 3/4] COPY --chown=root:root . /app
+#9 DONE 3.3s
+
+#10 [build 4/4] RUN if [ "$DOCKER_ARCH" = "amd64" ] || [ "linux/amd64" = "linux/amd64" ]; then export DN_RUNTIME=linux-musl-x64; echo 'Building x64'; fi     && if [ "$DOCKER_ARCH" = "arm64" ] || [ "linux/amd64" = "linux/arm64" ]; then export DN_RUNTIME=linux-musl-arm64; echo 'Build ARM'; fi     && dotnet publish /app/slsk-batchdl/slsk-batchdl.csproj -c Release -r "$DN_RUNTIME" -p:PublishSingleFile=true -p:PublishTrimmed=true --self-contained=true -o build     && rm -f build/*.pdb
+#10 1.481 Building x64
+#10 1.902 
+#10 1.906 Welcome to .NET 6.0!
+#10 1.906 ---------------------
+#10 1.906 SDK Version: 6.0.136
+#10 1.906 
+#10 1.906 ----------------
+#10 1.906 Installed an ASP.NET Core HTTPS development certificate.
+#10 1.906 To trust the certificate run 'dotnet dev-certs https --trust' (Windows and macOS only).
+#10 1.906 Learn about HTTPS: https://aka.ms/dotnet-https
+#10 1.906 ----------------
+#10 1.906 Write your first app: https://aka.ms/dotnet-hello-world
+#10 1.906 Find out what's new: https://aka.ms/dotnet-whats-new
+#10 1.906 Explore documentation: https://aka.ms/dotnet-docs
+#10 1.906 Report issues and find source on GitHub: https://github.com/dotnet/core
+#10 1.906 Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli
+#10 1.906 --------------------------------------------------------------------------------------
+#10 2.270 Microsoft (R) Build Engine version 17.0.4+85d71072f for .NET
+#10 2.270 Copyright (C) Microsoft Corporation. All rights reserved.
+#10 2.270 
+#10 2.918   Determining projects to restore...
+#10 37.03   Restored /app/slsk-batchdl/slsk-batchdl.csproj (in 33.61 sec).
+#10 37.22 /root/.nuget/packages/system.text.encodings.web/9.0.1/buildTransitive/netcoreapp2.0/System.Text.Encodings.Web.targets(4,5): warning : System.Text.Encodings.Web 9.0.1 doesn't support net6.0 and has not been tested with it. Consider upgrading your TargetFramework to net8.0 or later. You may also set <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings> in the project file to ignore this warning and attempt to run in this unsupported configuration at your own risk. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 37.22 /root/.nuget/packages/system.io.pipelines/9.0.1/buildTransitive/netcoreapp2.0/System.IO.Pipelines.targets(4,5): warning : System.IO.Pipelines 9.0.1 doesn't support net6.0 and has not been tested with it. Consider upgrading your TargetFramework to net8.0 or later. You may also set <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings> in the project file to ignore this warning and attempt to run in this unsupported configuration at your own risk. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 37.23 /root/.nuget/packages/microsoft.bcl.asyncinterfaces/9.0.1/buildTransitive/netcoreapp2.0/Microsoft.Bcl.AsyncInterfaces.targets(4,5): warning : Microsoft.Bcl.AsyncInterfaces 9.0.1 doesn't support net6.0 and has not been tested with it. Consider upgrading your TargetFramework to net8.0 or later. You may also set <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings> in the project file to ignore this warning and attempt to run in this unsupported configuration at your own risk. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 37.23 /root/.nuget/packages/system.text.json/9.0.1/buildTransitive/netcoreapp2.0/System.Text.Json.targets(4,5): warning : System.Text.Json 9.0.1 doesn't support net6.0 and has not been tested with it. Consider upgrading your TargetFramework to net8.0 or later. You may also set <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings> in the project file to ignore this warning and attempt to run in this unsupported configuration at your own risk. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Utilities/Utils.cs(607,36): warning CS8714: The type 'K' cannot be used as type parameter 'TKey' in the generic type or method 'Dictionary<TKey, TValue>'. Nullability of type argument 'K' doesn't match 'notnull' constraint. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(127,136): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(127,185): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(132,120): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(132,169): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(137,186): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(137,235): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(204,199): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(227,217): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(240,226): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(109,49): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(109,77): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(124,206): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(129,224): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(134,163): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(139,197): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(269,150): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(274,184): warning CS8625: Cannot convert null literal to non-nullable reference type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Config.cs(145,12): warning CS8618: Non-nullable field 'configProfiles' must contain a non-null value when exiting constructor. Consider declaring the field as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Config.cs(145,12): warning CS8618: Non-nullable field 'appliedProfiles' must contain a non-null value when exiting constructor. Consider declaring the field as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Config.cs(145,12): warning CS8618: Non-nullable field 'arguments' must contain a non-null value when exiting constructor. Consider declaring the field as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Models/TrackLists.cs(74,22): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Models/TrackLists.cs(76,17): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Models/TrackLists.cs(80,21): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Models/TrackLists.cs(81,13): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(96,35): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Models/TrackLists.cs(163,61): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(254,33): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(258,33): warning CS8629: Nullable value type may be null. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(267,44): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Config.cs(445,38): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(204,29): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(318,39): warning CS8629: Nullable value type may be null. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(356,39): warning CS8629: Nullable value type may be null. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(373,34): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(635,30): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(612,79): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(683,38): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(689,49): warning CS8604: Possible null reference argument for parameter 'path' in 'string[] Directory.GetFiles(string path, string searchPattern, SearchOption searchOption)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(651,42): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Config.cs(576,35): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(320,87): warning CS8604: Possible null reference argument for parameter 'indexEditor' in 'bool DownloaderApplication.SetNotFoundLastTime(Config config, Track track, M3uEditor indexEditor)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(325,44): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(326,74): warning CS8604: Possible null reference argument for parameter 'indexEditor' in 'List<Track> DownloaderApplication.DoSkipNotFound(Config config, List<Track> tracks, M3uEditor indexEditor)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(337,44): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(346,45): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(480,48): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(395,46): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(402,50): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(409,42): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(413,25): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(413,50): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(418,41): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(499,78): warning CS8604: Possible null reference argument for parameter 'searchService' in 'Task Printing.PrintResults(TrackListEntry tle, List<Track> existing, List<Track> notFound, Config config, Searcher searchService)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(531,105): warning CS8604: Possible null reference argument for parameter 'existing' in 'void Printing.PrintTracksTbd(List<Track> toBeDownloaded, List<Track> existing, List<Track> notFound, TrackType type, Config config, bool summary = true)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(531,115): warning CS8604: Possible null reference argument for parameter 'notFound' in 'void Printing.PrintTracksTbd(List<Track> toBeDownloaded, List<Track> existing, List<Track> notFound, TrackType type, Config config, bool summary = true)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(578,48): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(655,17): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(667,22): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(691,19): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(513,48): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(523,46): warning CS8603: Possible null reference return. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(541,24): warning CS8603: Possible null reference return. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/YouTube.cs(69,13): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(715,16): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(723,107): warning CS8604: Possible null reference argument for parameter 'searchService' in 'InteractiveModeManager.InteractiveModeManager(DownloaderApplication app, TrackListEntry tle, List<List<Track>> list, bool retrieveFolder, HashSet<string>? retrievedFolders, Searcher searchService, string? filterStr = null)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(732,64): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(743,102): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(747,98): warning CS8604: Possible null reference argument for parameter 'response' in 'Task<(bool WasCancelled, int FileCount)> DownloaderApplication.RetrieveFullFolderCancellableAsync(List<Track> tracks, SearchResponse response, string soulseekDir, string? customMessage = null)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(784,80): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(820,110): warning CS8604: Possible null reference argument for parameter 'response' in 'Task<(bool WasCancelled, int FileCount)> DownloaderApplication.RetrieveFullFolderCancellableAsync(List<Track> tracks, SearchResponse response, string soulseekDir, string? customMessage = null)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(851,35): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(862,69): warning CS8604: Possible null reference argument for parameter 'trackLists' in 'Config Config.UpdateProfiles(TrackListEntry tle, TrackLists trackLists)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(889,35): warning CS8604: Possible null reference argument for parameter 'source' in 'IEnumerable<Track> Enumerable.Where<Track>(IEnumerable<Track> source, Func<Track, bool> predicate)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(896,27): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(960,51): warning CS8604: Possible null reference argument for parameter 'path' in 'DirectoryInfo Directory.CreateDirectory(string path)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(964,50): warning CS8604: Possible null reference argument for parameter 'startDir' in 'void Utils.DeleteAncestorsIfEmpty(string startDir, string root)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(979,34): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(149,16): warning CS8618: Non-nullable field '_server' must contain a non-null value when exiting constructor. Consider declaring the field as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/Downloader.cs(24,19): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/Downloader.cs(37,51): warning CS8604: Possible null reference argument for parameter 'path' in 'DirectoryInfo Directory.CreateDirectory(string path)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/Downloader.cs(53,35): warning CS8604: Possible null reference argument for parameter 'path' in 'DirectoryInfo Directory.CreateDirectory(string path)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/Downloader.cs(88,27): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(198,46): warning CS8622: Nullability of reference types in type of parameter 'state' of 'Task Spotify.OnErrorReceived(object sender, string error, string state)' doesn't match the target delegate 'Func<object, string, string?, Task>' (possibly because of nullability attributes). [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(327,36): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(329,39): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(331,41): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(331,41): warning CS8604: Possible null reference argument for parameter 'source' in 'IEnumerable<string?> Enumerable.Select<object, string?>(IEnumerable<object> source, Func<object, string?> selector)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(331,111): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(331,40): warning CS8619: Nullability of reference types in value of type 'string?[]' doesn't match target type 'string[]'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(333,35): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(334,36): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(335,36): warning CS8605: Unboxing a possibly null value. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(336,49): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(336,81): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/FileManager.cs(136,75): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(361,36): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(363,44): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(401,25): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1013,84): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1026,49): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1027,59): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1044,65): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1045,45): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1046,64): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1052,34): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1061,45): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1062,64): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1092,101): warning CS8604: Possible null reference argument for parameter 'searchService' in 'InteractiveModeManager.InteractiveModeManager(DownloaderApplication app, TrackListEntry tle, List<List<Track>> list, bool retrieveFolder, HashSet<string>? retrievedFolders, Searcher searchService, string? filterStr = null)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1101,69): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1124,103): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1163,35): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1078,46): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/FileManager.cs(317,24): warning CS8603: Possible null reference return. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/FileManager.cs(322,20): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/FileManager.cs(324,74): warning CS8604: Possible null reference argument for parameter 'path' in 'string Path.GetRelativePath(string relativeTo, string path)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(408,27): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(418,39): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(422,45): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(422,45): warning CS8604: Possible null reference argument for parameter 'source' in 'IEnumerable<string?> Enumerable.Select<object, string?>(IEnumerable<object> source, Func<object, string?> selector)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(422,115): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(422,44): warning CS8619: Nullability of reference types in value of type 'string?[]' doesn't match target type 'string[]'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(426,37): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(426,37): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(427,37): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(427,37): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(428,38): warning CS8605: Unboxing a possibly null value. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(429,35): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(429,35): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1217,53): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1236,27): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1250,27): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1269,19): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1281,19): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1291,27): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1302,19): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/DownloaderApplication.cs(1310,29): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/FileManager.cs(281,57): warning CS8604: Possible null reference argument for parameter 'path1' in 'string Path.Combine(string path1, string path2)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(460,31): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(464,35): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/InteractiveModeManager.cs(30,68): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(47,17): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(82,59): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(89,63): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(101,17): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/Spotify.cs(124,27): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/M3uEditor.cs(19,13): warning CS8618: Non-nullable property 'path' must contain a non-null value when exiting constructor. Consider declaring the property as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/M3uEditor.cs(19,13): warning CS8618: Non-nullable field 'parent' must contain a non-null value when exiting constructor. Consider declaring the field as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/M3uEditor.cs(19,13): warning CS8618: Non-nullable field 'lines' must contain a non-null value when exiting constructor. Consider declaring the field as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Services/M3uEditor.cs(41,39): warning CS8604: Possible null reference argument for parameter 'path' in 'string Utils.NormalizedPath(string path)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.63 /app/slsk-batchdl/Extractors/MusicBrainz.cs(113,26): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/MusicBrainz.cs(114,25): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/MusicBrainz.cs(153,44): warning CS8604: Possible null reference argument for parameter 'mbid' in 'Task<TrackLists> MusicBrainzClient.GetReleaseAsAlbum(string mbid, int max, int offset, Config config, bool fromReleaseGroup = false)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/MusicBrainz.cs(191,34): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/MusicBrainz.cs(192,33): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/MusicBrainz.cs(197,31): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/InteractiveModeManager.cs(213,52): warning CS8604: Possible null reference argument for parameter 'trackLists' in 'Config Config.UpdateProfiles(TrackListEntry tle, TrackLists trackLists)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/InteractiveModeManager.cs(263,30): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/InteractiveModeManager.cs(265,117): warning CS8604: Possible null reference argument for parameter 'response' in 'Task<(bool WasCancelled, int FileCount)> DownloaderApplication.RetrieveFullFolderCancellableAsync(List<Track> tracks, SearchResponse response, string soulseekDir, string? customMessage = null)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/List.cs(87,47): warning CS8604: Possible null reference argument for parameter 'source' in 'IEnumerable<Track> Enumerable.SelectMany<List<Track>, Track>(IEnumerable<List<Track>> source, Func<List<Track>, IEnumerable<Track>> selector)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/List.cs(89,25): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/List.cs(90,25): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Config.cs(1543,16): warning CS8603: Possible null reference return. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/List.cs(145,27): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(54,60): warning CS8604: Possible null reference argument for parameter 'progress' in 'SearchInfo.SearchInfo(ConcurrentDictionary<string, (SearchResponse, File)> results, ProgressBar progress)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(140,51): warning CS8604: Possible null reference argument for parameter 'key' in 'int ConcurrentDictionary<string, int>.AddOrUpdate(string key, int addValue, Func<string, int, int> updateValueFactory)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(171,97): warning CS8604: Possible null reference argument for parameter 'progress' in 'Task Downloader.DownloadFile(SearchResponse response, File file, string outputPath, Track track, ProgressBar progress, TrackListEntry tle, Config config, CancellationToken? ct = null, CancellationTokenSource? searchCts = null)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/Bandcamp.cs(105,37): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/Bandcamp.cs(115,33): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Extractors/Bandcamp.cs(116,34): warning CS8601: Possible null reference assignment. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/TrackSkipper.cs(438,21): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/TrackSkipper.cs(452,25): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/TrackSkipper.cs(492,30): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/TrackSkipper.cs(401,21): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(418,60): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/TrackSkipper.cs(353,55): warning CS8604: Possible null reference argument for parameter 'path' in 'string Utils.NormalizedPath(string path)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/TrackSkipper.cs(379,47): warning CS8604: Possible null reference argument for parameter 'path' in 'string Utils.NormalizedPath(string path)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/TrackSkipper.cs(218,55): warning CS8604: Possible null reference argument for parameter 'path' in 'string Utils.NormalizedPath(string path)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/TrackSkipper.cs(244,47): warning CS8604: Possible null reference argument for parameter 'path' in 'string Utils.NormalizedPath(string path)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/TrackSkipper.cs(79,43): warning CS8604: Possible null reference argument for parameter 'item' in 'bool HashSet<string>.Contains(string item)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(548,27): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(549,35): warning CS8620: Argument of type '(int[] sortedLengths, List<Track> album, string? user)' cannot be used for parameter 'item' of type '(int[] lengths, List<Track> album, string username)' in 'void List<(int[] lengths, List<Track> album, string username)>.Add((int[] lengths, List<Track> album, string username) item)' due to differences in the nullability of reference types. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(566,45): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(567,45): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(617,34): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(14,12): warning CS8618: Non-nullable property 'Username' must contain a non-null value when exiting constructor. Consider declaring the property as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(37,12): warning CS8618: Non-nullable property 'Filename' must contain a non-null value when exiting constructor. Consider declaring the property as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(52,25): warning CS8618: Non-nullable property 'User' must contain a non-null value when exiting constructor. Consider declaring the property as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(653,48): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(58,25): warning CS8618: Non-nullable property 'User' must contain a non-null value when exiting constructor. Consider declaring the property as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(59,25): warning CS8618: Non-nullable property 'File' must contain a non-null value when exiting constructor. Consider declaring the property as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(107,19): warning CS8618: Non-nullable property 'Artist' must contain a non-null value when exiting constructor. Consider declaring the property as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(110,19): warning CS8618: Non-nullable property 'Title' must contain a non-null value when exiting constructor. Consider declaring the property as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(113,19): warning CS8618: Non-nullable property 'Album' must contain a non-null value when exiting constructor. Consider declaring the property as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Services/Searcher.cs(829,19): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(191,41): warning CS8604: Possible null reference argument for parameter 'response' in 'UserInfoJson.UserInfoJson(SearchResponse response)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(192,66): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(57,81): warning CS8604: Possible null reference argument for parameter 'source' in 'IEnumerable<string> Enumerable.Select<(SearchResponse, File), string>(IEnumerable<(SearchResponse, File)> source, Func<(SearchResponse, File), string> selector)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(63,35): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(112,68): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(113,43): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(125,86): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(126,64): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(127,39): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(151,55): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(157,30): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(162,29): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(163,27): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(163,57): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(168,32): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(177,23): warning CS8604: Possible null reference argument for parameter 'source' in 'IEnumerable<List<Track>> Enumerable.Take<List<Track>>(IEnumerable<List<Track>> source, int count)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(179,44): warning CS8604: Possible null reference argument for parameter 'albumTracksList' in 'void JsonPrinter.PrintAlbumJson(List<List<Track>> albumTracksList, Track sourceTrack)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(183,32): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(188,54): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(190,51): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(297,24): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(298,83): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Utils.cs(246,39): warning CS8604: Possible null reference argument for parameter 'path' in 'DirectoryInfo Directory.CreateDirectory(string path)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Utils.cs(248,36): warning CS8604: Possible null reference argument for parameter 'startDir' in 'void Utils.DeleteAncestorsIfEmpty(string startDir, string root)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Utils.cs(255,32): warning CS8604: Possible null reference argument for parameter 'startDir' in 'void Utils.DeleteAncestorsIfEmpty(string startDir, string root)'. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'BrowseProgressUpdated' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'Connected' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'DemotedFromDistributedBranchRoot' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'Disconnected' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'DistributedChildAdded' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'DistributedChildDisconnected' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'DistributedNetworkReset' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'DistributedNetworkStateChanged' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'DistributedParentAdopted' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'DistributedParentDisconnected' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'DownloadDenied' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'DownloadFailed' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'ExcludedSearchPhrasesReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'GlobalMessageReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'LoggedIn' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PrivateMessageReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PrivateRoomMembershipAdded' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PrivateRoomMembershipRemoved' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PrivateRoomModeratedUserListReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PrivateRoomModerationAdded' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PrivateRoomModerationRemoved' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PrivateRoomUserListReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PrivilegedUserListReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PrivilegeNotificationReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PromotedToDistributedBranchRoot' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'PublicChatMessageReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'RoomJoined' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'RoomLeft' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'RoomListReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'RoomMessageReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'RoomTickerAdded' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'RoomTickerListReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'RoomTickerRemoved' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'SearchRequestReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'SearchResponseDelivered' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'SearchResponseDeliveryFailed' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'SearchResponseReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'SearchStateChanged' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'ServerInfoReceived' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'StateChanged' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'TransferProgressUpdated' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'TransferStateChanged' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'UserCannotConnect' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'UserStatisticsChanged' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'UserStatusChanged' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(15,16): warning CS8618: Non-nullable event 'DiagnosticGenerated' must contain a non-null value when exiting constructor. Consider declaring the event as nullable. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(306,39): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(310,26): warning CS8602: Dereference of a possibly null reference. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(312,47): warning CS8620: Argument of type 'IEnumerable<File?>' cannot be used for parameter 'files' of type 'IEnumerable<File>' in '(string parents, List<string> props) Printing.FolderInfo(IEnumerable<File> files)' due to differences in the nullability of reference types. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Utils.cs(609,32): warning CS8714: The type 'K' cannot be used as type parameter 'TKey' in the generic type or method 'Dictionary<TKey, TValue>'. Nullability of type argument 'K' doesn't match 'notnull' constraint. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(359,79): warning CS8629: Nullable value type may be null. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Printing.cs(362,73): warning CS8629: Nullable value type may be null. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(209,36): warning CS1998: This async method lacks 'await' operators and will run synchronously. Consider using the 'await' operator to await non-blocking API calls, or 'await Task.Run(...)' to do CPU-bound work on a background thread. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/Utils.cs(781,34): warning CS8714: The type 'T' cannot be used as type parameter 'TKey' in the generic type or method 'Dictionary<TKey, TValue>'. Nullability of type argument 'T' doesn't match 'notnull' constraint. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClient.cs(244,37): warning CS8600: Converting null literal or possible null value to non-nullable type. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(42,68): warning CS0067: The event 'MockSoulseekClient.PrivateMessageReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(38,60): warning CS0067: The event 'MockSoulseekClient.DownloadFailed' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(47,43): warning CS0067: The event 'MockSoulseekClient.PrivateRoomModerationRemoved' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(57,61): warning CS0067: The event 'MockSoulseekClient.RoomTickerAdded' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(30,72): warning CS0067: The event 'MockSoulseekClient.Disconnected' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(29,35): warning CS0067: The event 'MockSoulseekClient.DemotedFromDistributedBranchRoot' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(53,56): warning CS0067: The event 'MockSoulseekClient.RoomJoined' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(36,63): warning CS0067: The event 'MockSoulseekClient.DistributedParentDisconnected' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(27,67): warning CS0067: The event 'MockSoulseekClient.BrowseProgressUpdated' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(51,35): warning CS0067: The event 'MockSoulseekClient.PromotedToDistributedBranchRoot' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(55,45): warning CS0067: The event 'MockSoulseekClient.RoomListReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(28,35): warning CS0067: The event 'MockSoulseekClient.Connected' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(45,45): warning CS0067: The event 'MockSoulseekClient.PrivateRoomModeratedUserListReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(34,59): warning CS0067: The event 'MockSoulseekClient.DistributedNetworkStateChanged' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(48,45): warning CS0067: The event 'MockSoulseekClient.PrivateRoomUserListReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(72,56): warning CS0067: The event 'MockSoulseekClient.DiagnosticGenerated' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(58,68): warning CS0067: The event 'MockSoulseekClient.RoomTickerListReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(64,64): warning CS0067: The event 'MockSoulseekClient.SearchStateChanged' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(70,51): warning CS0067: The event 'MockSoulseekClient.UserStatisticsChanged' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(67,69): warning CS0067: The event 'MockSoulseekClient.TransferProgressUpdated' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(46,43): warning CS0067: The event 'MockSoulseekClient.PrivateRoomModerationAdded' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(33,35): warning CS0067: The event 'MockSoulseekClient.DistributedNetworkReset' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(54,54): warning CS0067: The event 'MockSoulseekClient.RoomLeft' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(56,65): warning CS0067: The event 'MockSoulseekClient.RoomMessageReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(32,62): warning CS0067: The event 'MockSoulseekClient.DistributedChildDisconnected' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(37,60): warning CS0067: The event 'MockSoulseekClient.DownloadDenied' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(41,35): warning CS0067: The event 'MockSoulseekClient.LoggedIn' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(35,63): warning CS0067: The event 'MockSoulseekClient.DistributedParentAdopted' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(39,64): warning CS0067: The event 'MockSoulseekClient.ExcludedSearchPhrasesReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(44,43): warning CS0067: The event 'MockSoulseekClient.PrivateRoomMembershipRemoved' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(61,67): warning CS0067: The event 'MockSoulseekClient.SearchResponseDelivered' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(65,47): warning CS0067: The event 'MockSoulseekClient.ServerInfoReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(52,71): warning CS0067: The event 'MockSoulseekClient.PublicChatMessageReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(63,68): warning CS0067: The event 'MockSoulseekClient.SearchResponseReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(71,47): warning CS0067: The event 'MockSoulseekClient.UserStatusChanged' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(68,66): warning CS0067: The event 'MockSoulseekClient.TransferStateChanged' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(31,62): warning CS0067: The event 'MockSoulseekClient.DistributedChildAdded' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(62,67): warning CS0067: The event 'MockSoulseekClient.SearchResponseDeliveryFailed' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(60,59): warning CS0067: The event 'MockSoulseekClient.SearchRequestReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(50,75): warning CS0067: The event 'MockSoulseekClient.PrivilegeNotificationReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(66,72): warning CS0067: The event 'MockSoulseekClient.StateChanged' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(59,63): warning CS0067: The event 'MockSoulseekClient.RoomTickerRemoved' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(49,64): warning CS0067: The event 'MockSoulseekClient.PrivilegedUserListReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(40,43): warning CS0067: The event 'MockSoulseekClient.GlobalMessageReceived' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(69,63): warning CS0067: The event 'MockSoulseekClient.UserCannotConnect' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl.Tests/TestClients/MockSoulseekClientNotImpl.cs(43,43): warning CS0067: The event 'MockSoulseekClient.PrivateRoomMembershipAdded' is never used [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(148,20): warning IL2026: Using member 'System.Text.Json.JsonSerializer.Serialize<System.Collections.Generic.IEnumerable<TrackResultJson>>(System.Collections.Generic.IEnumerable<TrackResultJson>, System.Text.Json.JsonSerializerOptions?)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(175,20): warning IL2026: Using member 'System.Text.Json.JsonSerializer.Serialize<System.Collections.Generic.List<AggregateTrackJson>>(System.Collections.Generic.List<AggregateTrackJson>, System.Text.Json.JsonSerializerOptions?)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(195,20): warning IL2026: Using member 'System.Text.Json.JsonSerializer.Serialize<System.Collections.Generic.IEnumerable<AlbumResultJson>>(System.Collections.Generic.IEnumerable<AlbumResultJson>, System.Text.Json.JsonSerializerOptions?)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 40.64 /app/slsk-batchdl/Utilities/JsonPrinter.cs(206,20): warning IL2026: Using member 'System.Text.Json.JsonSerializer.Serialize<System.Collections.Generic.IEnumerable<TrackJson>>(System.Collections.Generic.IEnumerable<TrackJson>, System.Text.Json.JsonSerializerOptions?)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 42.31   slsk-batchdl -> /app/slsk-batchdl/bin/Release/net6.0/linux-musl-x64/sldl.dll
+#10 52.19 /app/slsk-batchdl/Utilities/JsonPrinter.cs(175,9): Trim analysis warning IL2026: JsonPrinter.PrintAggregateJson(List<Track>): Using member 'System.Text.Json.JsonSerializer.Serialize<TValue>(TValue,JsonSerializerOptions)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /app/slsk-batchdl/Utilities/JsonPrinter.cs(195,9): Trim analysis warning IL2026: JsonPrinter.PrintAlbumJson(List<List<Track>>,Track): Using member 'System.Text.Json.JsonSerializer.Serialize<TValue>(TValue,JsonSerializerOptions)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /app/slsk-batchdl/Utilities/JsonPrinter.cs(206,9): Trim analysis warning IL2026: JsonPrinter.PrintIndexJson(IEnumerable<Track>): Using member 'System.Text.Json.JsonSerializer.Serialize<TValue>(TValue,JsonSerializerOptions)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /app/slsk-batchdl/Utilities/JsonPrinter.cs(148,9): Trim analysis warning IL2026: JsonPrinter.PrintTrackResultJson(Track,IEnumerable<ValueTuple<SearchResponse,File>>,Boolean): Using member 'System.Text.Json.JsonSerializer.Serialize<TValue>(TValue,JsonSerializerOptions)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 ILLink : Trim analysis warning IL2026: System.Data.DataSet.System.Xml.Serialization.IXmlSerializable.GetSchema(): Using member 'System.Data.DataSet.WriteXmlSchema(DataSet,XmlWriter)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. DataSet.GetSchema uses TypeDescriptor and XmlSerialization underneath which are not trimming safe. Members from serialized types may be trimmed if not referenced directly. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 ILLink : Trim analysis warning IL2026: System.Data.DataSet.System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader): Using member 'System.Data.DataSet.ReadXmlSerializableInternal(XmlReader)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. DataSet.ReadXml uses XmlSerialization underneath which is not trimming safe. Members from serialized types may be trimmed if not referenced directly. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 ILLink : Trim analysis warning IL2026: System.Data.DataSet.System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter): Using member 'System.Data.DataSet.WriteXmlInternal(XmlWriter)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. DataSet.WriteXml uses XmlSerialization underneath which is not trimming safe. Members from serialized types may be trimmed if not referenced directly. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 ILLink : Trim analysis warning IL2026: System.Data.DataTable.System.Xml.Serialization.IXmlSerializable.GetSchema(): Using member 'System.Data.DataTable.GetXmlSchema()' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. DataTable.GetSchema uses TypeDescriptor and XmlSerialization underneath which are not trimming safe. Members from serialized types may be trimmed if not referenced directly. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 ILLink : Trim analysis warning IL2026: System.Data.DataTable.System.Xml.Serialization.IXmlSerializable.ReadXml(XmlReader): Using member 'System.Data.DataTable.ReadXmlSerializableInternal(XmlReader)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. DataTable.ReadXml uses XmlSerialization underneath which is not trimming safe. Members from serialized types may be trimmed if not referenced directly. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 ILLink : Trim analysis warning IL2026: System.Data.DataTable.System.Xml.Serialization.IXmlSerializable.WriteXml(XmlWriter): Using member 'System.Data.DataTable.WriteXmlInternal(XmlWriter)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. DataTable.WriteXml uses XmlSerialization underneath which is not trimming safe. Members from serialized types may be trimmed if not referenced directly. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 ILLink : Trim analysis warning IL2026: System.Text.Json.Serialization.Metadata.DefaultJsonTypeInfoResolver.<get_MemberAccessor>g__Initialize|10_0(): Using member 'System.Text.Json.Serialization.Metadata.ReflectionMemberAccessor.ReflectionMemberAccessor()' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications. [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/anglesharp/1.3.0/lib/netstandard2.0/AngleSharp.dll : warning IL2104: Assembly 'AngleSharp' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/embedio/3.5.2/lib/netstandard2.0/EmbedIO.dll : warning IL2104: Assembly 'EmbedIO' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/goblinfactory.konsole/7.0.0.7-alpha/lib/netstandard2.0/Goblinfactory.Konsole.dll : warning IL2104: Assembly 'Goblinfactory.Konsole' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/google.apis.core/1.69.0/lib/net6.0/Google.Apis.Core.dll : warning IL2104: Assembly 'Google.Apis.Core' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/google.apis/1.69.0/lib/net6.0/Google.Apis.dll : warning IL2104: Assembly 'Google.Apis' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/htmlagilitypack/1.11.72/lib/netstandard2.0/HtmlAgilityPack.dll : warning IL2104: Assembly 'HtmlAgilityPack' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/newtonsoft.json/13.0.3/lib/net6.0/Newtonsoft.Json.dll : warning IL2104: Assembly 'Newtonsoft.Json' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/soulseek/8.5.0/lib/netstandard2.1/Soulseek.dll : warning IL2104: Assembly 'Soulseek' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/spotifyapi.web/7.2.1/lib/net6.0/SpotifyAPI.Web.dll : warning IL2104: Assembly 'SpotifyAPI.Web' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/system.codedom/7.0.0/lib/net6.0/System.CodeDom.dll : warning IL2104: Assembly 'System.CodeDom' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/system.text.json/9.0.1/lib/netstandard2.0/System.Text.Json.dll : warning IL2104: Assembly 'System.Text.Json' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/taglibsharp/2.3.0/lib/netstandard2.0/TagLibSharp.dll : warning IL2104: Assembly 'TagLibSharp' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 52.19 /root/.nuget/packages/unosquare.swan.lite/3.1.0/lib/netstandard2.0/Swan.Lite.dll : warning IL2104: Assembly 'Swan.Lite' produced trim warnings. For more information see https://aka.ms/dotnet-illink/libraries [/app/slsk-batchdl/slsk-batchdl.csproj]
+#10 54.39   Optimizing assemblies for size, which may change the behavior of the app. Be sure to test after publishing. See: https://aka.ms/dotnet-illink
+#10 55.50   slsk-batchdl -> /app/build/
+#10 DONE 58.5s
+
+#11 [app 1/4] RUN ln -snf /usr/share/zoneinfo/Etc/GMT /etc/localtime && echo Etc/GMT > /etc/timezone
+#11 CACHED
+
+#12 [app 2/4] RUN   echo "**** install runtime packages ****" &&   apk --no-cache add     dotnet6-runtime     python3     py3-pip     ffmpeg &&   pip3 install --break-system-packages yt-dlp &&   echo "**** cleanup ****" &&   rm -rf     /root/.cache     /tmp/*
+#12 CACHED
+
+#13 [app 3/4] COPY docker/root/ /
+#13 CACHED
+
+#14 [app 4/4] COPY --from=build /app/build/* /usr/bin/
+#14 CACHED
+
+#15 exporting to image
+#15 exporting layers done
+#15 exporting manifest sha256:0a1abc5d4a4b0430837f15cbe5fea42bc3f1d8f5e371001c1ecd4419cb57ec24 0.1s done
+#15 exporting config sha256:ed6434412b7bdcc222f0ac268b4cb544d186a6faf49577fe37e1c7283a474d5e
+#15 exporting config sha256:ed6434412b7bdcc222f0ac268b4cb544d186a6faf49577fe37e1c7283a474d5e 0.0s done
+#15 exporting attestation manifest sha256:7aa9575d39daa289f2da04a5a230ace2b0873484917f2318249488928ccdd53c
+#15 exporting attestation manifest sha256:7aa9575d39daa289f2da04a5a230ace2b0873484917f2318249488928ccdd53c 0.5s done
+#15 exporting manifest list sha256:8fa2b3c01236b6239f2ed01d2139067e8daa0ddb2bba27fab48ed7cbb933c63c
+#15 exporting manifest list sha256:8fa2b3c01236b6239f2ed01d2139067e8daa0ddb2bba27fab48ed7cbb933c63c 0.2s done
+#15 naming to docker.io/library/slsk-batchdl-sldl:latest
+#15 naming to docker.io/library/slsk-batchdl-sldl:latest 0.0s done
+#15 unpacking to docker.io/library/slsk-batchdl-sldl:latest 0.1s done
+#15 DONE 1.5s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.0s
+ Image slsk-batchdl-sldl Built

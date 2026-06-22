@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker pull:*)",
+      "WebSearch",
+      "Skill(update-config)",
+      "Bash(xargs -I{} cat ~/.claude/debug/{})",
+      "Bash(curl *)",
+      "Bash(claude --version)",
+      "Bash(claude mcp *)",
+      "Bash(top -bn1)",
+      "Bash(ps aux *)",
+      "Bash(sensors)",
+      "Bash(kill 6000 *)",
+      "Bash(pip3 --version)",
+      "Bash(command -v ffmpeg whisper)",
+      "Bash(poetry env *)",
+      "Bash(poetry run *)",
+      "Bash(nvidia-smi)",
+      "Bash(ldconfig -p)",
+      "Bash(systemctl --user status soupawhisper.service)",
+      "Bash(journalctl *)",
+      "Bash(arecord *)",
+      "Bash(systemctl --user restart soupawhisper.service)",
+      "Bash(systemctl --user status soupawhisper.service --no-pager)",
+      "Bash(kill %1)",
+      "Bash(systemctl --user is-active soupawhisper.service)",
+      "Bash(systemctl --user status soupawhisper)",
+      "Bash(systemctl --user restart soupawhisper)",
+      "Bash(systemctl --user status soupawhisper --no-pager)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(systemctl --user status pipewire)",
+      "Bash(echo \"pulse exit: $?\")",
+      "Bash(echo \"default exit: $?\")",
+      "Bash(docker compose *)",
+      "Bash(python3 -c ' *)",
+      "Bash(chmod +x *)"
+    ]
+  }
+}

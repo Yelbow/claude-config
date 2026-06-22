@@ -1,0 +1,774 @@
+mv: not replacing "/home/jelle/Music/Habby's House/Elmyx - W4NT U.mp3"
+mv: not replacing "/home/jelle/Music/Habby's House/Elmyx - Nothing Like U.mp3"
+mv: cannot move "/home/jelle/Music/Habby's House/Habby's House/Another Level - Feed Me, Flux Pavilion, Kill The Noise.flac" to "/home/jelle/Music/Habby's House/Another Level - Feed Me, Flux Pavilion, Kill The Noise.flac": Permission denied
+mv: not replacing "/home/jelle/Music/Habby's House/01 Janus Modal.flac"
+mv: not replacing "/home/jelle/Music/Habby's House/07 - Fool Me Twice.flac"
+mv: cannot move '/home/jelle/Music/Habby'\''s House/Habby'\''s House/Habstrakt - From Within (part 1) - 01 - From Within.flac' to '/home/jelle/Music/Habby'\''s House/Habstrakt - From Within (part 1) - 01 - From Within.flac': Permission denied
+mv: not replacing "/home/jelle/Music/Habby's House/Gnomen - You Say.flac"
+mv: cannot move '/home/jelle/Music/Habby'\''s House/Habby'\''s House/Habstrakt - From Within (part 1) - 02 - 2015.flac' to '/home/jelle/Music/Habby'\''s House/Habstrakt - From Within (part 1) - 02 - 2015.flac': Permission denied
+mv: not replacing '/home/jelle/Music/Habby'\''s House/Elmyx & UPOP - Reves.mp3'
+mv: cannot move "/home/jelle/Music/Habby's House/Habby's House/01. Habstrakt - Don't Stop.flac" to "/home/jelle/Music/Habby's House/01. Habstrakt - Don't Stop.flac": Permission denied
+mv: not replacing "/home/jelle/Music/Habby's House/Elmyx - Burn Inside.mp3"
+mv: not replacing "/home/jelle/Music/Habby's House/Elmyx - Want To Know.mp3"
+mv: not replacing "/home/jelle/Music/Habby's House/01 - Revolt.flac"
+mv: not replacing "/home/jelle/Music/Habby's House/Elmyx - Luver.mp3"
+Not empty (conflicts?): /home/jelle/Music/Habby's House/Habby's House
+mv: cannot move '/home/jelle/Music/House voor het gepeupel/House voor het gepeupel/31 - Oliver Heldens, Boy Matthews - Details (feat. Boy Matthews).mp3' to '/home/jelle/Music/House voor het gepeupel/31 - Oliver Heldens, Boy Matthews - Details (feat. Boy Matthews).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/House voor het gepeupel/House voor het gepeupel/Sofi Tukker_House Arrest_01_House Arrest.flac' to '/home/jelle/Music/House voor het gepeupel/Sofi Tukker_House Arrest_01_House Arrest.flac': Permission denied
+mv: cannot move '/home/jelle/Music/House voor het gepeupel/House voor het gepeupel/02. Tchami - Proud (feat. Daecolm).mp3' to '/home/jelle/Music/House voor het gepeupel/02. Tchami - Proud (feat. Daecolm).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/House voor het gepeupel/Mr. Belt & Wezol - Finally (Radio Edit).flac'
+mv: cannot move '/home/jelle/Music/House voor het gepeupel/House voor het gepeupel/This Groove (feat. Lenno).flac' to '/home/jelle/Music/House voor het gepeupel/This Groove (feat. Lenno).flac': Permission denied
+mv: not replacing '/home/jelle/Music/House voor het gepeupel/jauz_&_karra_-_wildlife_(kolidescopes_remix).mp3'
+mv: cannot move '/home/jelle/Music/House voor het gepeupel/House voor het gepeupel/Riton-Turn Me On (feat. Vula)-01-Turn Me On (feat. Vula).flac' to '/home/jelle/Music/House voor het gepeupel/Riton-Turn Me On (feat. Vula)-01-Turn Me On (feat. Vula).flac': Permission denied
+Not empty (conflicts?): /home/jelle/Music/House voor het gepeupel/House voor het gepeupel
+mv: cannot move '/home/jelle/Music/Liked songs 1/Liked songs 1/ricky retro - OMG.mp3' to '/home/jelle/Music/Liked songs 1/ricky retro - OMG.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Liked songs 1/01 - Control.flac'
+mv: not replacing '/home/jelle/Music/Liked songs 1/Diskirz, FLIX - Suffer (Original Mix).mp3'
+mv: cannot move '/home/jelle/Music/Liked songs 1/Liked songs 1/Sofi Tukker, Gorgon City - House Arrest - www.electronicfresh.com.mp3' to '/home/jelle/Music/Liked songs 1/Sofi Tukker, Gorgon City - House Arrest - www.electronicfresh.com.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Liked songs 1/Liked songs 1/1 Ballie (feat. Kah-Lo).flac' to '/home/jelle/Music/Liked songs 1/1 Ballie (feat. Kah-Lo).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Liked songs 1/01 - Sacrificial.flac'
+mv: not replacing '/home/jelle/Music/Liked songs 1/western stab.wav'
+mv: not replacing '/home/jelle/Music/Liked songs 1/Atrip - All I Want (Original Mix).mp3'
+mv: not replacing '/home/jelle/Music/Liked songs 1/Brohug - Ready (Original Mix).mp3'
+Not empty (conflicts?): /home/jelle/Music/Liked songs 1/Liked songs 1
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/04-calvin_harris-ready_for_the_weekend_high_contrast_remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/04-calvin_harris-ready_for_the_weekend_high_contrast_remix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Love You So (Lenzman Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Love You So (Lenzman Remix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/60.Duke_Dumont_Feat._Jax_Jones-I_Got_U_(High_Contrast_Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/60.Duke_Dumont_Feat._Jax_Jones-I_Got_U_(High_Contrast_Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/0103 - Strobe Dimension remix.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/01. Freddie McGregor - Reggae Boom (Ed Solo Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/01. Freddie McGregor - Reggae Boom (Ed Solo Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Rudimental - Lay It All On Me (feat. Ed Sheeran) [Calyx & TeeBee Remix].mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/NERO - Into the Night (remixes) - 04 - Into the Night (Dawn Wall remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/NERO - Into the Night (remixes) - 04 - Into the Night (Dawn Wall remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/01-the_world_is_a_beautiful_place_and_i_am_no_longer_afraid_to_die-dimmed_sun.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/01-the_world_is_a_beautiful_place_and_i_am_no_longer_afraid_to_die-dimmed_sun.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/02. Dan Caplen - Trouble (feat. Ms Banks) (Calyx & TeeBee Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01. Waited All Night.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/02 - Kove - Feel Love Again (feat. Dimension).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/10. There’s a Price on Your Head (Danny Byrd remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/1-05 Disintegration (Memtrix remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Love Me Again - Kove Remix.flac'
+mv: not replacing "/home/jelle/Music/Drum and Bass remixes of popular songs/0153 - Melano - Don't Fight It.flac"
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Phil Mac & Fizzy Gillespie - Swing & Bass Compilation Album Vol. 1 - 08 What'\''d I Say.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Phil Mac & Fizzy Gillespie - Swing & Bass Compilation Album Vol. 1 - 08 What'\''d I Say.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Hayden James_Something About You (The Remixes)_03_Something About You (SpectraSoul remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/04. BCee - Consumed (Logistics Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/13. No Soul - High Contrast Mix Bonus track.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/48. JiKay & MNKN - Take Me (ft.Gaby Henshaw) (EdIt remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/High Contrast - Days Go By - 2019 Mix.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/04. Rudimental - Never Let You Go (SpectraSoul Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/04. Rudimental - Never Let You Go (SpectraSoul Remix).flac': Permission denied
+mv: not replacing "/home/jelle/Music/Drum and Bass remixes of popular songs/10. The Prototypes, Amy Pearson - Don't Let Me Go.flac"
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Ostbahnhof & Ugo Platana - Feel The Night (Koncept Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Ostbahnhof & Ugo Platana - Feel The Night (Koncept Remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Moby; Pola & Bryson - The Drum & Bass Remixes - 1 - Porcelain - Pola & Bryson Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Moby; Pola & Bryson - The Drum & Bass Remixes - 1 - Porcelain - Pola & Bryson Remix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Amy Steele - The Wolves (Lenzman Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Amy Steele - The Wolves (Lenzman Remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Sigala; John Newman; Nile Rodgers; Andy C - Give Me Your Love (Remixes) (feat. Nile Rodgers) - 1 - Give Me Your Love (feat. Nile Rodgers) - Andy C Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Sigala; John Newman; Nile Rodgers; Andy C - Give Me Your Love (Remixes) (feat. Nile Rodgers) - 1 - Give Me Your Love (feat. Nile Rodgers) - Andy C Remix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/54-deekline-king_of_the_bong_o.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/54-deekline-king_of_the_bong_o.flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/0107 - The Look Camo and Krooked remix.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/0107 - The Look Camo and Krooked remix.flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/62-serial_killaz_and_run_tingz_cru_feat._tenor_fly_and_blackout_ja--bun_babylon_(dj_hybrid_remix)-oma.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Hold On (Metrik Remix) - Nano.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Hold On (Metrik Remix) - Nano.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Alyx Ander feat. Srey Davi - Memories of You (feat. Srey Davi) (Pola & Bryson Remix) (Pola & Bryson Remix).mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Amy Steele - Bury You Deep (Technimatic Remix).mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Strobot - Netsky Remix.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Dj CUTMAN - POP+STARS 𝐯𝐬 MEGALOVANIA - 03 - K+DA - POP+STARS (Drum & Bass Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/52. john metcalfe - sycamore (etherwood remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/0105 - Witchcraft Netsky remix.m4a' to '/home/jelle/Music/Drum and Bass remixes of popular songs/0105 - Witchcraft Netsky remix.m4a': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Begin by Letting Go.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Andrew Bayer, Matt Lange, Kerry Leva - In And Out Of Phase - Calyx & TeeBee Remix.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/03. MK - Always (feat Alana - Friction remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/03. MK - Always (feat Alana - Friction remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01. 1000x.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01. Tinie Tempah - Not Letting Go (feat. Jess Glynne) (Matrix & Futurebound Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/03 - Alice Noisia remix.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Why We Lose.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01. David Boomah - Where Do We Go from Here (One Love) (Calibre Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Moby - Drum and Bass Remixes - 02 Why Does My Heart Feel So Bad Technimatic remix.flac'
+mv: cannot move "/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Adam F - Circles - 7'' Edit.mp3" to "/home/jelle/Music/Drum and Bass remixes of popular songs/Adam F - Circles - 7'' Edit.mp3": Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Tam Cooper - Be Bold (Wilkinson Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Tam Cooper - Be Bold (Wilkinson Remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - go - goddard. Remix.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Maduk - Believe - Logistics Remix.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/07. Ficci, Lameduza - Wish (S.I.N Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Smokey Joe & The Kid - Rough & Tough - 01 - Slow Drag.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/(07) - - Count Basic K&D Session , Speechless Drum & Bass.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/(07) - - Count Basic K&D Session , Speechless Drum & Bass.flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Graces (Icicle Remix) - Amy Steele.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/03 Special (Nu_Tone Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/03 Special (Nu_Tone Remix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Grum - Straight To Your Heart - Legion & Logam Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Grum - Straight To Your Heart - Legion & Logam Remix.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Storm Queen - Look Right Through Brookes Brothers Remix - 5B - 86.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/46. thomas oliver - if i move to mars (urbandawn remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/02. Strangers.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/02. Strangers.flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/03-pablo_nouvelle-you_dont_understand_(calibre_remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/03-pablo_nouvelle-you_dont_understand_(calibre_remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/02 - Get Down (Smooth Remix).mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/04-joe_goddard_feat_valentina-gabriel_(calibre_remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/20. Andreya Triana - Lullaby (Logistics remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Dua Lipa, Netsky - Be the One - Netsky Remix.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01. Hidden Orchestra - Vorka (DC Breaks Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Specimen A & Deekline - All The Way Up (Ed Solo Remix).flac'
+mv: not replacing "/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Who's Loving You - Pt. 2.mp3"
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/09 DJ Fresh & Sigma feat. Koko - Lassitude (Club Mix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/09 DJ Fresh & Sigma feat. Koko - Lassitude (Club Mix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/149 - London Grammar, Dc Breaks - Oh Woman Oh Man - Dc Breaks Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/149 - London Grammar, Dc Breaks - Oh Woman Oh Man - Dc Breaks Remix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/0101 - Strangers Matrix and Futurebound remix.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/0101 - Strangers Matrix and Futurebound remix.flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/09. Kokiri - Turn Back Time (Retrospect) (Koven Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/1. Tom Walker - Leave a Light On (High Contrast Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/ARLE - Close To You (Pola & Bryson Remix).opus'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Eyes Closed.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Rusko - Somebody To Love - Sigma Remix.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/03-gorgon_city_feat._zak_abel-unmissable_(metrik_remix).mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Souls - I Wait for You (Dawn Wall Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Souls - I Wait for You (Dawn Wall Remix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/04 - The World feat. Lena Cullen (Teebee Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/04 - The World feat. Lena Cullen (Teebee Remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/05 - Ghosts n Stuff - Sub Focus Remix.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Alex Clare - War Rages On (Etherwood Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Alex Clare - War Rages On (Etherwood Remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/02-pierce_fulton-kuaga_(lost_time)_(s.p.y_instrumental)-96d569c3.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/08. Animale (feat. Dragonette) (The Prototypes Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Weiss - You'\''re Sunshine (DJ Marky Remix).mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/05 - Blue Sky Action (Logistics Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Wasted Love - Spectrasoul Remix.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Miike Snow - Black and Blue Netsky Remix.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Vaults - Midnight River (Memtrix Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Vaults - Midnight River (Memtrix Remix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/04 Pjanoo - High Contrast Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/04 Pjanoo - High Contrast Remix.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Mista Trick And Fizzy Gillespie And Lottie Jones - Smile.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/01 I Need A Dollar.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/01 I Need A Dollar.flac': Permission denied
+mv: not replacing "/home/jelle/Music/Drum and Bass remixes of popular songs/02-Human - Rudimental Remix-Rag'n'Bone Man, Rudimental.flac"
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Good Luck - Circadian Remix.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Becky Hill - Warm - Danny Byrd Remix - 4A.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/0102 - Liberate Matrix and Futurebound remix.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/02 - I Got What You Need (Every Night) (S.P.Y remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/DJ Fresh feat. Ella Eyre - Gravity (DJ Marky remix).mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/13. Feint - Snake Eyes (feat. CoMa).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/36 Serial Killaz - Jamaican Boy.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Oliver Heldens x Becky Hill - Gecko (Overdrive) (Matrix & Futurebound Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Oliver Heldens x Becky Hill - Gecko (Overdrive) (Matrix & Futurebound Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Dutchies (State Of Mind Remix) - Shapeshifter.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/01-route_94_feat._jess_glynne-my_love_(sigma_remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/01-route_94_feat._jess_glynne-my_love_(sigma_remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/05 - She'\''s On Fire (Calibre Remix) - Bo Saris.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Naughty Boy - Never Be Your Woman - 1 - Never Be Your Woman - SHY FX Radio Edit.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Naughty Boy - Never Be Your Woman - 1 - Never Be Your Woman - SHY FX Radio Edit.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/03 Get Free - Andy C Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/03 Get Free - Andy C Remix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/The Prodigy - Voodoo People (Pendulum remix) - 02 - Smack My Bitch Up (Sub Focus remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/The Prodigy - Voodoo People (Pendulum remix) - 02 - Smack My Bitch Up (Sub Focus remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/05. Tritonal feat. Steph Jones - Blackout (Cyantific Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Bonobo - Bonus Remixes - 2012 - 06 - The Keeper (Redeyes Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Bonobo - Bonus Remixes - 2012 - 06 - The Keeper (Redeyes Remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/04-dc_breaks_feat_eva_lazarus--we_never_slow_down-babas.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/04-dc_breaks_feat_eva_lazarus--we_never_slow_down-babas.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Etherwood - In Stillness - 07 - Three Eagles.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Etherwood - In Stillness - 07 - Three Eagles.flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/1-03. Good Times (Cyantific Remix).m4a' to '/home/jelle/Music/Drum and Bass remixes of popular songs/1-03. Good Times (Cyantific Remix).m4a': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/054 - High Contrast, Unglued - If We Ever - Unglued Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/054 - High Contrast, Unglued - If We Ever - Unglued Remix.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/04-blonde_and_craig_david-nothing_like_this_kove_remix-g3l.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/01 Birdy - Wild Horses (Matrix & Futurebound Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/01 Birdy - Wild Horses (Matrix & Futurebound Remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/094 - DJ Fresh - Bang Bang (feat. R.City, Selah Sue & Craig David) [René LaVice'\''s Trigger Happy Remix].flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/094 - DJ Fresh - Bang Bang (feat. R.City, Selah Sue & Craig David) [René LaVice'\''s Trigger Happy Remix].flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/01 - Baddadan (feat. IRAH, Flowdan, Trigga & Takura).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Baddadan (feat. IRAH, Flowdan, Trigga & Takura).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Way Out West - The Gift (Logistics Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Way Out West - The Gift (Logistics Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Snap! - The Power - Greatest Hits - 17 - Cult of Snap! (Matrix & Futurebound Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/04 - Swan Song (From the Motion Picture _Alita_ Battle Angel_) (Calibre Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/04 - Swan Song (From the Motion Picture _Alita_ Battle Angel_) (Calibre Remix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Gorgon City - Go All Night feat. Jennifer Hudson (Wilkinson Remix)(1).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Gorgon City - Go All Night feat. Jennifer Hudson (Wilkinson Remix)(1).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/272 - Axwell - I Found U (High Contrast'\''s Old Skool Revenge Mix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/272 - Axwell - I Found U (High Contrast'\''s Old Skool Revenge Mix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Maduk - Ghost Assassin (feat Veela - Vip).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Maduk - Ghost Assassin (feat Veela - Vip).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/04. Submotion Orchestra - All Yours (S.P.Y Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01. Why Does My Heart Feel so Bad.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Anton Powers - Baby (remixes) - 03 - Baby (Rene Lavice remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Original Nuttah 25 (feat. IRAH) - Chase & Status Remix - Uk Apache, SHY FX, IRAH, Chase & Status.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Tritonal - Getaway (Remixes) - 01 - Getaway - Koven Remix.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/0104 - I Remember J Majik and Wickaman remix.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/03 - Freefall (feat. Julie Hardy) - High Maintenance Remix.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/03 Hearts Ain'\''t Gonna Lie (High Contrast Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/10. Kove - Searching.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/10. Kove - Searching.flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/18 Voodoo People (Pendulum Mix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/18 Voodoo People (Pendulum Mix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/10 Danny Byrd - Planet Earth.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/19 air france - gothenburg belongs to me.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/01. Above, Beyond, Zoë Johnston - My Own Hymn (Keeno Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/01. Above, Beyond, Zoë Johnston - My Own Hymn (Keeno Remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Adele - Hometown Glory (High Contrast Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Adele - Hometown Glory (High Contrast Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/06. Tarz - Soul Switch.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Indiana_-_Mess_around_Etherwood_Remix.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/11. Wideboys - Addicted 2 The Bass (Tantrum Desire Remix).mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Strong - High Contrast Remix.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Chase & Status - All Goes Wrong (Dawn Wall Remix) - 1 - All Goes Wrong - Dawn Wall Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Chase & Status - All Goes Wrong (Dawn Wall Remix) - 1 - All Goes Wrong - Dawn Wall Remix.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/10. Children of Zeus - Still Standing (Lenzman Instrumental Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/leavemealone - Nia Archives Remix - Fred again.., Baby Keem, Nia Archives.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/leavemealone - Nia Archives Remix - Fred again.., Baby Keem, Nia Archives.flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/02. Two Minds (Dimension Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/02. Two Minds (Dimension Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/08. Adele - Hello (High Contrast Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Breathe - Sub Zero Remix - Delilah.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Breathe - Sub Zero Remix - Delilah.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/16. Naughty Boy feat. Wiz Khalifa & Ella Eyre - Think About It (Wilkinson Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/16. Naughty Boy feat. Wiz Khalifa & Ella Eyre - Think About It (Wilkinson Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - The Touch - Netsky Remix.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Sunshine (feat. Dan Harkna) - Nu_Tone Remix.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Etherwood - Blue Leaves - 01 - Souvenirs.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Etherwood - Blue Leaves - 01 - Souvenirs.flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Rio (feat. Macklemore & Digital Farm Animals) - Remix.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/01 System - Matrix and Futurebound Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/01 System - Matrix and Futurebound Remix.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Would You (go to bed with me_).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Jessie Ware - Midnight (Goldie Remix).mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Jakwob-Fade_Ft_Maiday_Wilkinson_Remix_.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/04 Pistols At Dawn - Culture Shock Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/04 Pistols At Dawn - Culture Shock Remix.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/0102 - Lost Away Hybrid Minds remix.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Gorgon City Fe. Laura Welsh - Here For You Roni Size Remix_pn - 12A - 87_pn - 12A - 87.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/12 - Rooms (Skanna Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/12 - Rooms (Skanna Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/401. OFFAIAH - Trouble (1991 Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Hospital We Are 18 - Disc 1 - 07 - Four Tet - Angel Echoes (Logistics Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Hospital We Are 18 - Disc 1 - 07 - Four Tet - Angel Echoes (Logistics Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/1. Save Somebody (feat. Callum Beattie) [SPY Vs. High Contrast Remix].flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Sigma ft. Take That - Cry (Nu -Tone Remix).opus'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Fatboy Slim - Right Here, Right Now (Friction One in the Jungle Remix) - Right Here, Right Now - Friction One in the Jungle Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Fatboy Slim - Right Here, Right Now (Friction One in the Jungle Remix) - Right Here, Right Now - Friction One in the Jungle Remix.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/06. Shapeshifter - The Touch (Camo & Krooked Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Silverlined (Delta Heavy Remix)_216561456 - XYconstant.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Heart Crossed - Workforce.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/037 - Jerome Price - Me Minus You (DC Breaks Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/05. Tiesto - Red Lights (Blame Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/05. Tiesto - Red Lights (Blame Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/02 - Empty Love feat. Ed Thomas (GLXY Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/02. Fatboy Slim, The Rolling Stones - Satisfaction Skank.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/02. Fatboy Slim, The Rolling Stones - Satisfaction Skank.flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Feel Like Jumpin (Ed Solo Jungle Remix).mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Netsky - Everyday + Come Back Home - 02 - Come Back Home.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/68. ambient jazz ensemble -  waiting for space (dylan colby swerve reunion remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/1-01. Hurts (Dimension Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/03 Right Here - Andy C Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/03 Right Here - Andy C Remix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/[2010] Die & Interface - Bright Lights (Feat. William Cartwright - Netsky Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/[2010] Die & Interface - Bright Lights (Feat. William Cartwright - Netsky Remix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/01 ~ Blue Orchid (High Contrast Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/01 ~ Blue Orchid (High Contrast Remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/02. High Contrast - Remind Me.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Galaxies (Logistics Remix) - WRLD.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/04 - Unorthodox (Logistics remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/04 - Unorthodox (Logistics remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Chase & Status - RTRN II JUNGLE - 07 - Weed & Rum.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/THE BABY NAMBOOS - ANCOATS2ZAMBIA (DILLINJA REMIX).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/THE BABY NAMBOOS - ANCOATS2ZAMBIA (DILLINJA REMIX).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Eli Eli - Maduk Remix - Misun.ogg'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/02-Metrik-Want_My_Love_feat._Elisabeth_Troy_(Club_Mix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/02-Metrik-Want_My_Love_feat._Elisabeth_Troy_(Club_Mix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/aa-die_and_interface_feat_william_cartwright-bright_lights_(lenzman_remix)-sour.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Culture Shock - City Lights - 01 - City Lights.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/04 - Muhammad Ali 2.0 High Contrast remix.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/04 - Muhammad Ali 2.0 High Contrast remix.flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/17. Après - Chicago (Technimatic Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/KREAM & Clara Mae - Drowning (Keeno Remix)_344588569 - KREAM.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/08 - Hiko Hiko.flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/02 Let Go for Tonight - High Contrast Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/02 Let Go for Tonight - High Contrast Remix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/04 - Step Away.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/04 - Step Away.flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - The Lighter.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Ephemerals - Life Is Good (Technimatic Remix).flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/03-breakage_feat._jess_mills-fighting_fire_(loadstar_remix).mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/1-02 All Blue.flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/1-02 All Blue.flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/288 - Kideko - The Jam (Brookes Brothers Remix) - 5A - 87.50.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/02 - Skin - Wilkinson Remix.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Friction - Now or Never - 01 - Now or Never.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Gorgon City - Ready For Your Love - Etherwood Remix.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Mista Trick - Taking a Bath (Splish Splash) - 01 - Taking a Bath (Splish Splash).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Cadenza - People (DJ Zinc Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Cadenza - People (DJ Zinc Remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/03. High Contrast - Questions.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Little Dragon - Little Man - 02 - Little Man (Calyx & Teebee remix).mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/15. Above & Beyond feat. Richard Bedford - Thing Called Love (Nu-Tone Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/15. Above & Beyond feat. Richard Bedford - Thing Called Love (Nu-Tone Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/02. T & Sugah, Voicians - Demons.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Jakwob - Fade (Etherwood VIP).flac'
+mv: not replacing "/home/jelle/Music/Drum and Bass remixes of popular songs/11 - In For The Kill - Skream's Let's Get Ravey Remix.mp3"
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/James Arthur - Recovery - 03 - Recovery (Drumsound & Bassline Smith remix) - Lidarr.flac'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Jareth - Kaleidoscope (Hybrid Minds Remix).mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/0108 - Kaleidoscope Ferry Corsten remix.mp3'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Chase & Status - Spoken Word (1991 Remix) - 1 - Spoken Word - 1991 Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Chase & Status - Spoken Word (1991 Remix) - 1 - Spoken Word - 1991 Remix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/207-tinie_tempah-pass_out__dc_breaks_remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/207-tinie_tempah-pass_out__dc_breaks_remix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/02 - Find Me (Sigma VIP Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/02 - Find Me (Sigma VIP Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Ministry of Sound Australia - Anthems - Winter Anthems 2017 - 24 - Rag'\''n'\''bone Man - Human (Calyx & Teebee Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/S.P.Y - By Your Side - 02 - By Your Side (Logistics remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/S.P.Y - By Your Side - 02 - By Your Side (Logistics remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/03-john_newman_feat_charlie_wilson-tiring_game_spectrasoul_remix-g3l.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01. Silent Dust - 1959 (Calibre Remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/06. David Zowie - House Every Weekend (Loadstar Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/06. David Zowie - House Every Weekend (Loadstar Remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/038 - Mj Cole - Pictures In My Head - High Contrast Remix.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/038 - Mj Cole - Pictures In My Head - High Contrast Remix.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 Platoon (SpectraSoul remix).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/Breathing Underwater (Matrix & Futurebound Remix) - Emeli Sande.mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/Breathing Underwater (Matrix & Futurebound Remix) - Emeli Sande.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Wilkinson - Dirty Love feat. Talay Riley (TC Remix).mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/Plan B - Deepest Shame (Andy C Remix) - 13-11-2020.mp3'
+mv: not replacing '/home/jelle/Music/Drum and Bass remixes of popular songs/01 - Work It Out (feat. Digital Farm Animals).flac'
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/03 And The World Was Gone (Calibre Remix).mp3' to '/home/jelle/Music/Drum and Bass remixes of popular songs/03 And The World Was Gone (Calibre Remix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs/47 - Thomas Oliver - Shine Like The Sun (Nu- Logic Remix).flac' to '/home/jelle/Music/Drum and Bass remixes of popular songs/47 - Thomas Oliver - Shine Like The Sun (Nu- Logic Remix).flac': Permission denied
+Not empty (conflicts?): /home/jelle/Music/Drum and Bass remixes of popular songs/Drum and Bass remixes of popular songs
+mv: not replacing '/home/jelle/Music/HS Modern UKG/087 - Soul Mass Transit System - Murderation (4 The Bristol Crew Mix).flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/02. Soul Mass Transit System - Break Ur Heart.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/01. Soul Mass Transit System - Need Someone.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/FINEART, jazza'\''s dance party - Eyes Wide Shut (Extended Mix).mp3'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/Bushbaby - No Clip.mp3'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/Claybrook - KART 2.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/Oden & Fatzo - Set You Free (feat. Queen Rose).flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/Bushbaby - Untitled Emo Organ Banger.mp3'
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/04 - Soul Mass Transit System - Fly.flac' to '/home/jelle/Music/HS Modern UKG/04 - Soul Mass Transit System - Fly.flac': Permission denied
+mv: not replacing '/home/jelle/Music/HS Modern UKG/Higgo - Think Twice - 01 - Think Twice.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/01. Soul Mass Transit System - Nobody Else But U.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/01 - Soul Mass Transit System - Babylon.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/014 - Main Phase - Shake.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/02 - 95 Selection.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/03 - Gonna Be Alright.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/Interplanetary Criminal - Coming On Strong EP - 03 - Beat Work.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/10. AC Slater & BIJOU - Louis V (MPH Remix).flac'
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/03 - Soul Mass Transit System - Real Love (Mercy Mix).flac' to '/home/jelle/Music/HS Modern UKG/03 - Soul Mass Transit System - Real Love (Mercy Mix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/Sammy Virji, Interplanetary Criminal - Damager.flac' to '/home/jelle/Music/HS Modern UKG/Sammy Virji, Interplanetary Criminal - Damager.flac': Permission denied
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/Drone - Dance With the Devil - 10 - Always.flac' to '/home/jelle/Music/HS Modern UKG/Drone - Dance With the Devil - 10 - Always.flac': Permission denied
+mv: not replacing '/home/jelle/Music/HS Modern UKG/04 - Listen.flac'
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/05 M1 Impulse.mp3' to '/home/jelle/Music/HS Modern UKG/05 M1 Impulse.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/01 - With U.flac' to '/home/jelle/Music/HS Modern UKG/01 - With U.flac': Permission denied
+mv: not replacing '/home/jelle/Music/HS Modern UKG/Silva Bumpa - HARD13 - 01 - Next 2 Me.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/01 - B.O.T.A. (Baddest Of Them All) - Edit.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/04-silva_bumpa-passion-10571f91.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/Bushbaby - Cutty Dub 23.flac'
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/Todd Edwards - Thank You - MPH Remix.mp3' to '/home/jelle/Music/HS Modern UKG/Todd Edwards - Thank You - MPH Remix.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/HS Modern UKG/03. ATW - Backshot.flac'
+mv: not replacing "/home/jelle/Music/HS Modern UKG/Digital Koala - '97.mp3"
+mv: not replacing '/home/jelle/Music/HS Modern UKG/02. ATW - 100%.flac'
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/02 wave90.mp3' to '/home/jelle/Music/HS Modern UKG/02 wave90.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/04 Broken.mp3' to '/home/jelle/Music/HS Modern UKG/04 Broken.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/051. Julio Bashmore -- Au Seve.flac' to '/home/jelle/Music/HS Modern UKG/051. Julio Bashmore -- Au Seve.flac': Permission denied
+mv: not replacing '/home/jelle/Music/HS Modern UKG/105 - Soul Mass Transit System - Take Me To XTC.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/Bushbaby - In My Arms.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/03 - Soul Mass Transit System - Bad.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/034 - Soul Mass Transit System - Hold U Tight.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/097 - Silva Bumpa - Feel Aight.flac'
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/02-silva_bumpa_megan_wroe-without_u_(radio_edit)-99bc4638.flac' to '/home/jelle/Music/HS Modern UKG/02-silva_bumpa_megan_wroe-without_u_(radio_edit)-99bc4638.flac': Permission denied
+mv: not replacing '/home/jelle/Music/HS Modern UKG/Conducta - Lessons - 02 - Lessons (Interplanetary Criminal ‘Back 2 Skool’ mix).flac'
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/Digital Koala - Pull Up.mp3' to '/home/jelle/Music/HS Modern UKG/Digital Koala - Pull Up.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/Sammy Virji - Truth (with Flava D).mp3' to '/home/jelle/Music/HS Modern UKG/Sammy Virji - Truth (with Flava D).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/HS Modern UKG/02. Soul Mass Transit System - Hold U Tight.flac'
+mv: not replacing '/home/jelle/Music/HS Modern UKG/01 - Wine.flac'
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/03 Champagne Bubblers.mp3' to '/home/jelle/Music/HS Modern UKG/03 Champagne Bubblers.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/HS Modern UKG/HS Modern UKG/06 No Clip.mp3' to '/home/jelle/Music/HS Modern UKG/06 No Clip.mp3': Permission denied
+Not empty (conflicts?): /home/jelle/Music/HS Modern UKG/HS Modern UKG
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/448 - Splitsing - Wind en zeilen.flac'
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/01 - Reach Me.flac' to '/home/jelle/Music/My Shazam Tracks/01 - Reach Me.flac': Permission denied
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/Chicago - Street Player (2003 Remaster).wav' to '/home/jelle/Music/My Shazam Tracks/Chicago - Street Player (2003 Remaster).wav': Permission denied
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/01-bish-i_want_u-mkd.mp3'
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/01 Little Things.flac' to '/home/jelle/Music/My Shazam Tracks/01 Little Things.flac': Permission denied
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/Friction - Supersonic Basstripper Remix.mp3'
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/03. Soul Mass Transit System - Jump (Rushing Mix).flac' to '/home/jelle/Music/My Shazam Tracks/03. Soul Mass Transit System - Jump (Rushing Mix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/Lemtom - Back 2 Front - 01-01 Back 2 Front.flac' to '/home/jelle/Music/My Shazam Tracks/Lemtom - Back 2 Front - 01-01 Back 2 Front.flac': Permission denied
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/Daytime (Free State Full Vocal Mix) - 4 Strings; Free State.flac'
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/01. Break, Total Science, Mefjus - Dog'\''s Dinner (Mefjus Remix).flac' to '/home/jelle/Music/My Shazam Tracks/01. Break, Total Science, Mefjus - Dog'\''s Dinner (Mefjus Remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/01. Sub Zero - Bullet.flac' to '/home/jelle/Music/My Shazam Tracks/01. Sub Zero - Bullet.flac': Permission denied
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/02. Daryl Hall & John Oates - Out of Touch (Video Mix).flac' to '/home/jelle/Music/My Shazam Tracks/02. Daryl Hall & John Oates - Out of Touch (Video Mix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/Phaseone - Icarus (Shockone Remix).flac' to '/home/jelle/Music/My Shazam Tracks/Phaseone - Icarus (Shockone Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/Pigeon Hole x of the trees - Slow Craft.mp3'
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/20 Physical.flac' to '/home/jelle/Music/My Shazam Tracks/20 Physical.flac': Permission denied
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/01 ZAAZAA.flac'
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/04 It'\''ll All Be Over (DJ Koze Remix - Radio Edit).mp3' to '/home/jelle/Music/My Shazam Tracks/04 It'\''ll All Be Over (DJ Koze Remix - Radio Edit).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/90s Man - Jeremy Sylvester (Original Mix).mp3' to '/home/jelle/Music/My Shazam Tracks/90s Man - Jeremy Sylvester (Original Mix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/01. Waeys, Wingz & Rueben - Buss Up.flac'
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/Pass The Dutchie (Special 12” Club Version) - Musical Youth.flac' to '/home/jelle/Music/My Shazam Tracks/Pass The Dutchie (Special 12” Club Version) - Musical Youth.flac': Permission denied
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/Latte - Everybody Skank Original Mix - www.djsoundtop.com.mp3' to '/home/jelle/Music/My Shazam Tracks/Latte - Everybody Skank Original Mix - www.djsoundtop.com.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/01 Boogie Oogie Oogie (Single Version - Remastered 2002).flac' to '/home/jelle/Music/My Shazam Tracks/01 Boogie Oogie Oogie (Single Version - Remastered 2002).flac': Permission denied
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/Subsonic - Feel Ur Touch - 01 - Feel Ur Touch.flac'
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/410 - Spider Murphy Gang - Skandal im Sperrbezirk (Remastered 2007).flac'
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/01 - Genesis.flac' to '/home/jelle/Music/My Shazam Tracks/01 - Genesis.flac': Permission denied
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/01 - Sete.flac'
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/19 - Bozart - Istanbul à Facette (Musumeci Reconstruction Mix) - Cm - 118.0.mp3' to '/home/jelle/Music/My Shazam Tracks/19 - Bozart - Istanbul à Facette (Musumeci Reconstruction Mix) - Cm - 118.0.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/Piano In The Dark.flac'
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/Wodda - Danger Zone.mp3'
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/01. Start Me Up.flac'
+mv: not replacing '/home/jelle/Music/My Shazam Tracks/01 - Steve Murphy - Eyes Behind The Door.flac'
+mv: cannot move "/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/031 - Tom Browne - Funkin' For Jamaica.flac" to "/home/jelle/Music/My Shazam Tracks/031 - Tom Browne - Funkin' For Jamaica.flac": Permission denied
+mv: cannot move '/home/jelle/Music/My Shazam Tracks/My Shazam Tracks/1-04 Monkey Spanner Version.flac' to '/home/jelle/Music/My Shazam Tracks/1-04 Monkey Spanner Version.flac': Permission denied
+Not empty (conflicts?): /home/jelle/Music/My Shazam Tracks/My Shazam Tracks
+mv: not replacing '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/01. A.M.C - Eject.flac'
+mv: not replacing "/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/16. Bladerunner - Don't Let Me Go.flac"
+mv: not replacing '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/01. Kanine - Division.flac'
+mv: not replacing '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/02. A.M.C - Operator.flac'
+mv: not replacing '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/06 - enta - Keep Your Distance (Mixed).flac'
+mv: not replacing '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/01. Kanine - Ultralight.flac'
+mv: cannot move '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/DnB jumpy mixed Dark Neuro 22-24/01. Bastion, Catching Cairo, Fade Black - Shapes.flac' to '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/01. Bastion, Catching Cairo, Fade Black - Shapes.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/504 - Turno - High Roller.flac'
+mv: cannot move '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/DnB jumpy mixed Dark Neuro 22-24/hayve - Between the Lines - 01 - Between the Lines.flac' to '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/hayve - Between the Lines - 01 - Between the Lines.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/01 - READY4DEM.flac'
+mv: cannot move '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/DnB jumpy mixed Dark Neuro 22-24/01-turno_and_sota-flappers-mkd.mp3' to '/home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/01-turno_and_sota-flappers-mkd.mp3': Permission denied
+Not empty (conflicts?): /home/jelle/Music/DnB jumpy mixed Dark Neuro 22-24/DnB jumpy mixed Dark Neuro 22-24
+mv: not replacing '/home/jelle/Music/HS Techy Bass house/DRENCH.flac'
+mv: not replacing '/home/jelle/Music/HS Techy Bass house/Aazar - Cop That.mp3'
+mv: not replacing '/home/jelle/Music/HS Techy Bass house/472. Bijou, Nostalgix - Bust It.mp3'
+mv: cannot move '/home/jelle/Music/HS Techy Bass house/HS Techy Bass house/01. After Image (feat. Mariana Bell).flac' to '/home/jelle/Music/HS Techy Bass house/01. After Image (feat. Mariana Bell).flac': Permission denied
+mv: cannot move '/home/jelle/Music/HS Techy Bass house/HS Techy Bass house/Nostalgix & DANNY TIME - Locked & Loaded.flac' to '/home/jelle/Music/HS Techy Bass house/Nostalgix & DANNY TIME - Locked & Loaded.flac': Permission denied
+mv: cannot move '/home/jelle/Music/HS Techy Bass house/HS Techy Bass house/02. Jesse Marco & Dances With White Girls - Vibrate.flac' to '/home/jelle/Music/HS Techy Bass house/02. Jesse Marco & Dances With White Girls - Vibrate.flac': Permission denied
+mv: not replacing '/home/jelle/Music/HS Techy Bass house/Firebeatz - Lose My Sh!t - 01 - Lose My Sh!t.flac'
+mv: not replacing '/home/jelle/Music/HS Techy Bass house/BIJOU & Purple Velvet Curtains - Beyond To Infinity.mp3'
+mv: cannot move '/home/jelle/Music/HS Techy Bass house/HS Techy Bass house/01. AC Slater feat. Scrufizzer - Night Rider (feat. Scrufizzer).flac' to '/home/jelle/Music/HS Techy Bass house/01. AC Slater feat. Scrufizzer - Night Rider (feat. Scrufizzer).flac': Permission denied
+mv: not replacing '/home/jelle/Music/HS Techy Bass house/Beat (Qlank Remix)_960127036 - Koos.mp3'
+Not empty (conflicts?): /home/jelle/Music/HS Techy Bass house/HS Techy Bass house
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/LWRNCE & CONNMAC - Front It (Original Mix) - www.electronicfresh.com.mp3' to '/home/jelle/Music/speed racer/LWRNCE & CONNMAC - Front It (Original Mix) - www.electronicfresh.com.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Groove Is In The Heart.flac' to '/home/jelle/Music/speed racer/Groove Is In The Heart.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/Shuffa - Telling Me.wav'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/01 - Witness.mp3' to '/home/jelle/Music/speed racer/01 - Witness.mp3': Permission denied
+mv: not replacing "/home/jelle/Music/speed racer/064 - Sam Deeley - Where's The Noise.flac"
+mv: not replacing '/home/jelle/Music/speed racer/071 - Soul Mass Transit System - 95 Selection.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/101_agzamoff_-_misileboy_(mix_1).mp3' to '/home/jelle/Music/speed racer/101_agzamoff_-_misileboy_(mix_1).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/Haul & Pull Up - Spa Street Sounds (Osmosis Jones Remix).mp3'
+mv: not replacing '/home/jelle/Music/speed racer/01 Ozzie Guven - Badderz.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Time Of Our Lives.flac' to '/home/jelle/Music/speed racer/Time Of Our Lives.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/04 One 2 One.flac' to '/home/jelle/Music/speed racer/04 One 2 One.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/Diffrent - A Little Closer - Oppidan Remix.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/03 - Soul Mass Transit System - Cookin Up Yer Brain.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Straight From The Underground - Riordan.flac' to '/home/jelle/Music/speed racer/Straight From The Underground - Riordan.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/REIMOND - Badboy.flac' to '/home/jelle/Music/speed racer/REIMOND - Badboy.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/021. DJANGO (NL) - Caught Me Slippin'\''.m4a' to '/home/jelle/Music/speed racer/021. DJANGO (NL) - Caught Me Slippin'\''.m4a': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/01 - DA BOOM SQUAD.flac' to '/home/jelle/Music/speed racer/01 - DA BOOM SQUAD.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/03 - Soul Mass Transit System - Feeeeeeel It.flac' to '/home/jelle/Music/speed racer/03 - Soul Mass Transit System - Feeeeeeel It.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/Mattik - Soundboy Murda.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/05 - Body.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/04. Soul Mass Transit System - Feelin U.flac' to '/home/jelle/Music/speed racer/04. Soul Mass Transit System - Feelin U.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/03 - Ghosting In The Rave.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Minista - Bubblin.mp3' to '/home/jelle/Music/speed racer/Minista - Bubblin.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/01 - Roll To The Rhythm.flac' to '/home/jelle/Music/speed racer/01 - Roll To The Rhythm.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/01 - Low Steppa - The Dub 99 (Original Mix).flac' to '/home/jelle/Music/speed racer/01 - Low Steppa - The Dub 99 (Original Mix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Dis Da Number - Scrappa (Original Mix).mp3' to '/home/jelle/Music/speed racer/Dis Da Number - Scrappa (Original Mix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/PJ Statham - Original Bubbla (Coldpast Extendo Remix).mp3' to '/home/jelle/Music/speed racer/PJ Statham - Original Bubbla (Coldpast Extendo Remix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/012 - Wax Thief - Bashment Vibe.mp3' to '/home/jelle/Music/speed racer/012 - Wax Thief - Bashment Vibe.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Prozak - Phenomenon.flac' to '/home/jelle/Music/speed racer/Prozak - Phenomenon.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Xeer - Need 2 Know (Extended Mix) [Futurism].mp3' to '/home/jelle/Music/speed racer/Xeer - Need 2 Know (Extended Mix) [Futurism].mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/02. Daffy - Save My Soul.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/03 Real Love (Mercy mix).mp3' to '/home/jelle/Music/speed racer/03 Real Love (Mercy mix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/02. Soul Mass Transit System - Extremely Dangerous.flac'
+mv: not replacing '/home/jelle/Music/speed racer/059 - oldboy - The Box.flac'
+mv: not replacing '/home/jelle/Music/speed racer/01-silva_bumpa-what_about_the_dj-a6c8f989.flac'
+mv: not replacing '/home/jelle/Music/speed racer/01 - Need Someone.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/001 - James Hype, Sam Harper, Bobby Harvey - Waterfalls (feat. Sam Harper & Bobby Harvey).mp3' to '/home/jelle/Music/speed racer/001 - James Hype, Sam Harper, Bobby Harvey - Waterfalls (feat. Sam Harper & Bobby Harvey).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/Soul Mass Transit System - Pressure.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/Oh My Gosh.flac'
+mv: not replacing '/home/jelle/Music/speed racer/03-daffy_x_riko_dan-wicked_and_wild_(ruff_style_remix)-7ef628dc.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/03. Main Phase - Bumpa Riddim.flac'
+mv: not replacing "/home/jelle/Music/speed racer/1. FM'92.flac"
+mv: not replacing '/home/jelle/Music/speed racer/01 - Ian Asher - Desire.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/101_kooller_feat._agzamoff_-_wake_the_town_(westguns_mix).mp3' to '/home/jelle/Music/speed racer/101_kooller_feat._agzamoff_-_wake_the_town_(westguns_mix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/03 Holding Back The Years.mp3' to '/home/jelle/Music/speed racer/03 Holding Back The Years.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Soul Mass Transit System - Would U Like.mp3' to '/home/jelle/Music/speed racer/Soul Mass Transit System - Would U Like.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/027 - Xander - Don'\''t Stop, Won'\''t Stop (Main Phase Remix).flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/02. Soul Mass Transit System - Untitled.flac' to '/home/jelle/Music/speed racer/02. Soul Mass Transit System - Untitled.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/104_agzamoff_-_go_away_(vocal_mix).mp3' to '/home/jelle/Music/speed racer/104_agzamoff_-_go_away_(vocal_mix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/01. Double 99 - Ripgroove.flac' to '/home/jelle/Music/speed racer/01. Double 99 - Ripgroove.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/Checan - Hytz (Original Mix).mp3'
+mv: not replacing '/home/jelle/Music/speed racer/SHUFFA & Logan Olm - Take Time.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/04 - Coming On Strong.flac'
+mv: not replacing '/home/jelle/Music/speed racer/02. Cotto - Murda Sound.flac'
+mv: not replacing '/home/jelle/Music/speed racer/Jordz - WYD.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/03. Daffy - Holding On 4 U.flac'
+mv: not replacing '/home/jelle/Music/speed racer/Jeremy Sylvester - The Lights (Soul Mass Transit System Remix) - www.djsoundtop.com.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/n4tee - feel me.wav'
+mv: not replacing '/home/jelle/Music/speed racer/01. Cotto - Lets Av It.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Introspekt - Forlorn - 03 Style So Hot.flac' to '/home/jelle/Music/speed racer/Introspekt - Forlorn - 03 Style So Hot.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/MPH - Compass - 02 - Flatline.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Riordan & Ellis Moss - GETAWAY.mp3' to '/home/jelle/Music/speed racer/Riordan & Ellis Moss - GETAWAY.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/ODF - Loveline.flac'
+mv: not replacing '/home/jelle/Music/speed racer/Mance - Beta Bass.wav'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Cotto - Chopped Up Charlie.mp3' to '/home/jelle/Music/speed racer/Cotto - Chopped Up Charlie.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Celaviedmai - Wicked Witch (Osmosis Jones Remix).mp3' to '/home/jelle/Music/speed racer/Celaviedmai - Wicked Witch (Osmosis Jones Remix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Veritas (UK) - Pump Dis.flac' to '/home/jelle/Music/speed racer/Veritas (UK) - Pump Dis.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/02. Silva Bumpa - Wickedest.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Cotto - Roll On.mp3' to '/home/jelle/Music/speed racer/Cotto - Roll On.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/04. Main Phase - Until The AM.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Various Artists - NOSMOKING01 - 01 Auramatic - Talk 2 The Deejay.wav' to '/home/jelle/Music/speed racer/Various Artists - NOSMOKING01 - 01 Auramatic - Talk 2 The Deejay.wav': Permission denied
+mv: not replacing "/home/jelle/Music/speed racer/02. Osmosis Jones, Dubplate Pressure - Watch Ya Bass Bins '24.flac"
+mv: not replacing '/home/jelle/Music/speed racer/Ghoulish - The Underground Way.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/02 - Soul Mass Transit System - Poison Dart.flac'
+mv: not replacing '/home/jelle/Music/speed racer/01 - Treat me right.flac'
+mv: not replacing '/home/jelle/Music/speed racer/03 - The Message.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Pablo Aristimuño - Django.mp3' to '/home/jelle/Music/speed racer/Pablo Aristimuño - Django.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/122 - Bluetoof - That Got Dark (Interplanetary Criminal Remix).flac'
+mv: not replacing '/home/jelle/Music/speed racer/Smokey Bubblin B - Listen To The DJ.mp3'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Bushbaby - Shake and Slide.flac' to '/home/jelle/Music/speed racer/Bushbaby - Shake and Slide.flac': Permission denied
+mv: not replacing "/home/jelle/Music/speed racer/01. Bullet Tooth - Don't Look Back.wav"
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Ghoulish - Hold Tight-1.mp3' to '/home/jelle/Music/speed racer/Ghoulish - Hold Tight-1.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Osmosis Jones - Osmosis Jones Is In The House 2 - 05 UK Raver (3am Mix).flac' to '/home/jelle/Music/speed racer/Osmosis Jones - Osmosis Jones Is In The House 2 - 05 UK Raver (3am Mix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/006 - Cesco - Move Too Slow.flac'
+mv: not replacing '/home/jelle/Music/speed racer/MPH - Stop Dawdling + The Streets - 02 - The Streets.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/01. Osmosis Jones, Prizefight - Welcome 2 Da Underground.flac' to '/home/jelle/Music/speed racer/01. Osmosis Jones, Prizefight - Welcome 2 Da Underground.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Diffrent - Piece Of My Soul.flac' to '/home/jelle/Music/speed racer/Diffrent - Piece Of My Soul.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/02. Main Phase - Bring It Back.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Veritas (UK) - Silly Games.flac' to '/home/jelle/Music/speed racer/Veritas (UK) - Silly Games.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/DJ SWISHERMAN -  MANGO.flac' to '/home/jelle/Music/speed racer/DJ SWISHERMAN -  MANGO.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/054 - Main Phase - 2 Tall.flac'
+mv: not replacing '/home/jelle/Music/speed racer/051 - Main Phase - All The Girls.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Wodda - Chestplate Business 003 - 01 Champion Phase.wav' to '/home/jelle/Music/speed racer/Wodda - Chestplate Business 003 - 01 Champion Phase.wav': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/Bushbaby - Feel The Rush.wav'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Bushbaby - Pumpin Jumpin - 01-01 Pumpin Jum.flac' to '/home/jelle/Music/speed racer/Bushbaby - Pumpin Jumpin - 01-01 Pumpin Jum.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/n4tee - UNIK.mp3' to '/home/jelle/Music/speed racer/n4tee - UNIK.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/01 - Soul Mass Transit System - Nobody Else But U.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Oldboy x Longeez - 5 YEARS OF BADMASH -BM0023- - 12 Real Evil.mp3' to '/home/jelle/Music/speed racer/Oldboy x Longeez - 5 YEARS OF BADMASH -BM0023- - 12 Real Evil.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Veritas (UK), Danny Snowden - Funk Soul.wav' to '/home/jelle/Music/speed racer/Veritas (UK), Danny Snowden - Funk Soul.wav': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Silva Bumpa - Automatic - 01 - Automatic.flac' to '/home/jelle/Music/speed racer/Silva Bumpa - Automatic - 01 - Automatic.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Minista, Danny Goliger - Cause It'\''s You (Original Mix).mp3' to '/home/jelle/Music/speed racer/Minista, Danny Goliger - Cause It'\''s You (Original Mix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/01. Killjoy - Roof It (4x4 Mix).flac' to '/home/jelle/Music/speed racer/01. Killjoy - Roof It (4x4 Mix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Robbie Williams; Danny Harrison; Julian Jonah - South Of The Border (187 Lockdown'\''s Southside Dub) - 1 - South Of The Border - 187 Lockdown'\''s Southside Dub.mp3' to '/home/jelle/Music/speed racer/Robbie Williams; Danny Harrison; Julian Jonah - South Of The Border (187 Lockdown'\''s Southside Dub) - 1 - South Of The Border - 187 Lockdown'\''s Southside Dub.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/1st Born & Ussy - Are You Mencal.mp3' to '/home/jelle/Music/speed racer/1st Born & Ussy - Are You Mencal.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/DJ Q - Est. 2003 Remixed - 02 I Couldn’t See - with Wolfie (Soul Mass Transit System Remix).mp3'
+mv: not replacing '/home/jelle/Music/speed racer/03 Main Phase - Childish.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/08 Main Phase - Rare Bargain Bin White Label Type Beat.flac' to '/home/jelle/Music/speed racer/08 Main Phase - Rare Bargain Bin White Label Type Beat.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/03 Prozak - Ruff Dub.flac'
+mv: not replacing '/home/jelle/Music/speed racer/016 - Ruff Kru - T.H.C (The Hardest Cru).flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Breathe Deep - Human Movement (Original Mix) 134.mp3' to '/home/jelle/Music/speed racer/Breathe Deep - Human Movement (Original Mix) 134.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/Tuff Culture - Born Wit A Swing.wav'
+mv: cannot move "/home/jelle/Music/speed racer/speed racer/Main Phase - Can't Cool With Em.mp3" to "/home/jelle/Music/speed racer/Main Phase - Can't Cool With Em.mp3": Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Silva Bumpa - HARD13 - 02 - BWU.flac' to '/home/jelle/Music/speed racer/Silva Bumpa - HARD13 - 02 - BWU.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Digital Dubplate Selection Vs. Dj Balloon - Blowjob.mp3' to '/home/jelle/Music/speed racer/Digital Dubplate Selection Vs. Dj Balloon - Blowjob.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/SILVA BUMPA - DREAMING.flac'
+mv: not replacing '/home/jelle/Music/speed racer/Osmosis Jones - Rudeboy.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/03 - soul mass transit system - gonna be alright.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/03 - Club Angel - Control Dem.flac' to '/home/jelle/Music/speed racer/03 - Club Angel - Control Dem.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/15 - Exile (Set Me Free) (Tony Lash Mix).mp3'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Cotto - I Know.flac' to '/home/jelle/Music/speed racer/Cotto - I Know.flac': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/Let'\''s Go B$Ng! - Milion (Original Mix) 140.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/Wikko - Running (Original Mix) [Chapter Eight].mp3'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Cotto - Warp Speed Euphoria.mp3' to '/home/jelle/Music/speed racer/Cotto - Warp Speed Euphoria.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/32. groovy D - Body 2 Body.flac'
+mv: not replacing '/home/jelle/Music/speed racer/Soul Mass Transit System -  Night Moves.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/03. Prizefight - Dread [elektrobeats.org].mp3' to '/home/jelle/Music/speed racer/03. Prizefight - Dread [elektrobeats.org].mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/02 - tower block dreams - yesldn.flac'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/02 - Kove - Love For You.flac' to '/home/jelle/Music/speed racer/02 - Kove - Love For You.flac': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/spotifydown.com - Ruff Battle Ground (Tuff Trax Remix Edit) - DJ Crisps.mp3' to '/home/jelle/Music/speed racer/spotifydown.com - Ruff Battle Ground (Tuff Trax Remix Edit) - DJ Crisps.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/Prizefight - Dubplate License.mp3' to '/home/jelle/Music/speed racer/Prizefight - Dubplate License.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/Soul Mass Transit System - HAUSDOGS001 - 02 Up In Da Club.mp3'
+mv: not replacing '/home/jelle/Music/speed racer/01. Jon Buccieri - The Black Jungle.flac'
+mv: not replacing '/home/jelle/Music/speed racer/Peggy Gou - Find The Way - DJ Q Remix.mp3'
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/ZOIG - Obsession (Original Mix).mp3' to '/home/jelle/Music/speed racer/ZOIG - Obsession (Original Mix).mp3': Permission denied
+mv: cannot move '/home/jelle/Music/speed racer/speed racer/03 - Mellow Man (Hypho UKG remix).mp3' to '/home/jelle/Music/speed racer/03 - Mellow Man (Hypho UKG remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/speed racer/PROZAK - Like This - 03 Like This (Sharda Remix).wav'
+mv: not replacing '/home/jelle/Music/speed racer/093 - DJ Q - Come With Me.flac'
+mv: not replacing '/home/jelle/Music/speed racer/03 - This 1.flac'
+Not empty (conflicts?): /home/jelle/Music/speed racer/speed racer
+mv: cannot move '/home/jelle/Music/DnB UK Vocal/DnB UK Vocal/10 - Immortals (feat. namashaiyoga).mp3' to '/home/jelle/Music/DnB UK Vocal/10 - Immortals (feat. namashaiyoga).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DnB UK Vocal/05 Drum&Bass DemiGod.flac'
+mv: cannot move '/home/jelle/Music/DnB UK Vocal/DnB UK Vocal/11 Insane.mp3' to '/home/jelle/Music/DnB UK Vocal/11 Insane.mp3': Permission denied
+Not empty (conflicts?): /home/jelle/Music/DnB UK Vocal/DnB UK Vocal
+mv: cannot move '/home/jelle/Music/Inisyel march crate entries garage/Inisyel march crate entries garage/01 Osmosis Jones - Auto Sequence.flac' to '/home/jelle/Music/Inisyel march crate entries garage/01 Osmosis Jones - Auto Sequence.flac': Permission denied
+Not empty (conflicts?): /home/jelle/Music/Inisyel march crate entries garage/Inisyel march crate entries garage
+mv: cannot move '/home/jelle/Music/140/140/Sol - Casey Club (Original Mix) 140.mp3' to '/home/jelle/Music/140/Sol - Casey Club (Original Mix) 140.mp3': Permission denied
+Not empty (conflicts?): /home/jelle/Music/140/140
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1599 - Simula - Ravioli.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Take You Higher - VIP - Tsuki.mp3'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/Chilly - Close To Me (VIP).mp3' to '/home/jelle/Music/Belgian Jump Up/Chilly - Close To Me (VIP).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/01-premium-freaks-mkd.mp3'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Hedex - Party VIP.mp3'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/15-simula-one_second-d005012a.mp3'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/Jackpot - TheFatRat.ogg' to '/home/jelle/Music/Belgian Jump Up/Jackpot - TheFatRat.ogg': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/0001 - TSUKI - Try Again.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/03-jeopardize_and_filthy_habits-the_venom-79b6a1f0.mp3' to '/home/jelle/Music/Belgian Jump Up/03-jeopardize_and_filthy_habits-the_venom-79b6a1f0.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/Exile - Destructive Vibrations (Dutta Remix).mp3' to '/home/jelle/Music/Belgian Jump Up/Exile - Destructive Vibrations (Dutta Remix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Aweminus - Feed On The Dead.mp3'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/2025-12-10 - Blocked and Reported - Premium Turning Point USA Gets Triggered.mp3' to '/home/jelle/Music/Belgian Jump Up/2025-12-10 - Blocked and Reported - Premium Turning Point USA Gets Triggered.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/021. Tsuki - Messiah.mp3'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/22_formula_-_the_taskmaster.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/01. Dj Guv - No More Games (VIP).flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/047 - Tsuki - Try Again - VIP.mp3' to '/home/jelle/Music/Belgian Jump Up/047 - Tsuki - Try Again - VIP.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1530 - Hedex - Forever.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/J Bookey & Captain Bass - The Inside.mp3'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/02 Phonk.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Hedex - From The Rave - 14 - End Of The World.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Hedex - From The Rave - 09 - Littleman.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Dutta - Burn For You.mp3'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1933 - Toxinate - So Much Love.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1594 - Netrek - Matador.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1533 - DJ Guv & Majistrate - Dirty cops.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1593 - Captain Bass - Hot & Spicy.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/Captain Bass, Toxinate - Feel The Light (Original Mix).mp3' to '/home/jelle/Music/Belgian Jump Up/Captain Bass, Toxinate - Feel The Light (Original Mix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/01 Heaven.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/0294 - PREMIUM - Menace.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Cowboy - Primate Remix - Dominator.mp3'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/Lixed - Get To Know (Original Mix) [Exert].mp3' to '/home/jelle/Music/Belgian Jump Up/Lixed - Get To Know (Original Mix) [Exert].mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1919 - TSUKI - Take You Higher.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1615 - MONSS - Click.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/Captain Bass - Remember Me.flac' to '/home/jelle/Music/Belgian Jump Up/Captain Bass - Remember Me.flac': Permission denied
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/04 - Something For The Weekend.mp3' to '/home/jelle/Music/Belgian Jump Up/04 - Something For The Weekend.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/01 Dreaming.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/02. Noir Dnb - Euphoria.mp3' to '/home/jelle/Music/Belgian Jump Up/02. Noir Dnb - Euphoria.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/24 Treason.mp3' to '/home/jelle/Music/Belgian Jump Up/24 Treason.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Antonymes - A Light From The Heavens.aac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Hedex - From The Rave - 05 - Sunset.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1633 - Woodlock - Game.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/01-premium_and_toxinate_and_master_error-onslaught.mp3' to '/home/jelle/Music/Belgian Jump Up/01-premium_and_toxinate_and_master_error-onslaught.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Hedex - From The Rave - 02 - Proxic.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Hedex - From The Rave - 08 - You Got Me.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/Premium_and_master_error_and_lixed-polybius-mkd.mp3' to '/home/jelle/Music/Belgian Jump Up/Premium_and_master_error_and_lixed-polybius-mkd.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/(V) Adam Nicolson [Seize The Fire-Trafalgar] 1-07 Chapter 2 - Order And Anxiety.mp3' to '/home/jelle/Music/Belgian Jump Up/(V) Adam Nicolson [Seize The Fire-Trafalgar] 1-07 Chapter 2 - Order And Anxiety.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/Cesrv - The Underground.mp3' to '/home/jelle/Music/Belgian Jump Up/Cesrv - The Underground.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Dux N Bass x Captain Bass Ft. Eliaz - Renegades.mp3'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/01. Tsuki; Toxinate - Break.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/1528 - PREMIUM - Telepathy.flac' to '/home/jelle/Music/Belgian Jump Up/1528 - PREMIUM - Telepathy.flac': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1807 - Dj Guv - Slice & Dice.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/Stronger - TheFatRat.ogg' to '/home/jelle/Music/Belgian Jump Up/Stronger - TheFatRat.ogg': Permission denied
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/02_premium_-_end_game_(ultimate_vip).flac' to '/home/jelle/Music/Belgian Jump Up/02_premium_-_end_game_(ultimate_vip).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/01 - Primate, Sachi - Together.wav' to '/home/jelle/Music/Belgian Jump Up/01 - Primate, Sachi - Together.wav': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1935 - Sanity - Erosion of Western Value.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1611 - Trafalgar & Woodz - Uncontrollable.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/02-Vince_Watson-Glow.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/Captain Bass - Pumping (Original Mix) - www.djsoundtop.com.mp3' to '/home/jelle/Music/Belgian Jump Up/Captain Bass - Pumping (Original Mix) - www.djsoundtop.com.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/Hedex - From The Rave - 07 - Soldiers.flac'
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1738 - Captain Bass - Flavour.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/1. EQUALIZER - Venom.wav' to '/home/jelle/Music/Belgian Jump Up/1. EQUALIZER - Venom.wav': Permission denied
+mv: not replacing '/home/jelle/Music/Belgian Jump Up/1634 - PREMIUM - Level Up.flac'
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/01 - Master Error - JTR & Quantix - Run (Master Error remix).flac' to '/home/jelle/Music/Belgian Jump Up/01 - Master Error - JTR & Quantix - Run (Master Error remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/02-noir_dnb_and_doinkgod-human.mp3' to '/home/jelle/Music/Belgian Jump Up/02-noir_dnb_and_doinkgod-human.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/Belgian Jump Up/Belgian Jump Up/04. Nu Wavy.flac' to '/home/jelle/Music/Belgian Jump Up/04. Nu Wavy.flac': Permission denied
+Not empty (conflicts?): /home/jelle/Music/Belgian Jump Up/Belgian Jump Up
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02 - Wireless.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Upgrade (UK) - Eyes on Me (Original Mix).mp3' to '/home/jelle/Music/DARK, ROLLER/Upgrade (UK) - Eyes on Me (Original Mix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/03. Kyrist & Insideinfo - Trivium.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01 In Plain Sight.flac' to '/home/jelle/Music/DARK, ROLLER/01 In Plain Sight.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/14. Wings.flac' to '/home/jelle/Music/DARK, ROLLER/14. Wings.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/10-koax-listen-22417cdf.mp3'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/024 - Fre4knc - Tradecraft (Original).mp3'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/QZB - New Energy Vol.3 - 08 Mount Doom.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/05-anile_x_mindstate-bbbr.mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01-melinki-here_comes.mp3' to '/home/jelle/Music/DARK, ROLLER/01-melinki-here_comes.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Waeys - Stopping Turning.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01 Sweetpea - Sniper.flac' to '/home/jelle/Music/DARK, ROLLER/01 Sweetpea - Sniper.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/03-tweakz_suns_teej-this_feeling-mkd.mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/04-crystal_clear_sweetpea-10_minutes-mkd.mp3' to '/home/jelle/Music/DARK, ROLLER/04-crystal_clear_sweetpea-10_minutes-mkd.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/1. Kasra, Chimpo - Outta Control.mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. Enei & En-vy - Drilla.flac' to '/home/jelle/Music/DARK, ROLLER/01. Enei & En-vy - Drilla.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/05. GLXY, Sustance - Soundguy.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/7. Seven-Headed - Wormwood.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01-smg-sono.mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/02. Envy, Submarine - Funk Control.flac' to '/home/jelle/Music/DARK, ROLLER/02. Envy, Submarine - Funk Control.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/04. Maksim - Process.flac' to '/home/jelle/Music/DARK, ROLLER/04. Maksim - Process.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02. Able, Thread - Broken Promise.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Particle - Pyro - 04 - Assassin.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/03-automatic-bayou.mp3'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/03. Submarine - Double Down.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/3-04 Break, DLR & Randall - Song and Dance.flac' to '/home/jelle/Music/DARK, ROLLER/3-04 Break, DLR & Randall - Song and Dance.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Hybrid Minds - Dry Land (Remixes) - 02 - Dry Land (Command Strange remix).flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/03. Visla - RAKKA (latesleeper Remix).flac' to '/home/jelle/Music/DARK, ROLLER/03. Visla - RAKKA (latesleeper Remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01-sweetpea-all_night_bender.mp3' to '/home/jelle/Music/DARK, ROLLER/01-sweetpea-all_night_bender.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Break - Overstayed.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/05. Ill Truth - Fallen.flac' to '/home/jelle/Music/DARK, ROLLER/05. Ill Truth - Fallen.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02. Emperor, Haribo - Twisted.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02 SFR.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/11. Visla & Lavance - Power Brick.flac' to '/home/jelle/Music/DARK, ROLLER/11. Visla & Lavance - Power Brick.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/0107. Sub Focus - Deep Space Data 3 remix.mp3' to '/home/jelle/Music/DARK, ROLLER/0107. Sub Focus - Deep Space Data 3 remix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/WAV -Take it There - Harley D - WAV.wav' to '/home/jelle/Music/DARK, ROLLER/WAV -Take it There - Harley D - WAV.wav': Permission denied
+mv: not replacing "/home/jelle/Music/DARK, ROLLER/2. QZB, Amoss - That's Basically It.mp3"
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/136 - LSB - Potshot.flac' to '/home/jelle/Music/DARK, ROLLER/136 - LSB - Potshot.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/04. Waeys, Molecular - Powerstream (Wingz Remix).flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/03. Need For Mirrors & Serum - Tekkers.flac' to '/home/jelle/Music/DARK, ROLLER/03. Need For Mirrors & Serum - Tekkers.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/QBIG & Zenith B - Impala.mp3' to '/home/jelle/Music/DARK, ROLLER/QBIG & Zenith B - Impala.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. SMG - Codebreaker.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Kyrist - Sidestep.flac' to '/home/jelle/Music/DARK, ROLLER/Kyrist - Sidestep.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01-melysma-touch_it.mp3' to '/home/jelle/Music/DARK, ROLLER/01-melysma-touch_it.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01_iamdoomed_-_vertigo.flac' to '/home/jelle/Music/DARK, ROLLER/01_iamdoomed_-_vertigo.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02. Molecular - Fair Warning.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Kasra - Ski Mask.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/03 - Downforce.mp3' to '/home/jelle/Music/DARK, ROLLER/03 - Downforce.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Feel - Misanthrop.flac' to '/home/jelle/Music/DARK, ROLLER/Feel - Misanthrop.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. London Elektricity - Cum Dancing (Mozey Remix).flac' to '/home/jelle/Music/DARK, ROLLER/01. London Elektricity - Cum Dancing (Mozey Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. KRÆK & NickBee - Brain Fog.mp3'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Teej, Thread - Constant.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Ed it - Refresh.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. Aries & Benny Page - Herbsmoke (Benny Page Remix).flac' to '/home/jelle/Music/DARK, ROLLER/01. Aries & Benny Page - Herbsmoke (Benny Page Remix).flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/04 - Runtime.flac' to '/home/jelle/Music/DARK, ROLLER/04 - Runtime.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02-ratso-silence_(original_mix).mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/1985 Music - Atlas - 3 - 11 Rockwell & Scepticz - LENG.flac' to '/home/jelle/Music/DARK, ROLLER/1985 Music - Atlas - 3 - 11 Rockwell & Scepticz - LENG.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Monty - Hit the Lights - 03 - Cargo.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02 Notice The Reverse.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01 Control.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Crystal Clear - Fire in the Hole Original Mix.mp3' to '/home/jelle/Music/DARK, ROLLER/Crystal Clear - Fire in the Hole Original Mix.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01 - Gutter.mp3' to '/home/jelle/Music/DARK, ROLLER/01 - Gutter.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Noisia - Facade + Moonway Renegade - 01 - Facade.flac' to '/home/jelle/Music/DARK, ROLLER/Noisia - Facade + Moonway Renegade - 01 - Facade.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/IAMDOOMED-SECRET AGENT.mp3' to '/home/jelle/Music/DARK, ROLLER/IAMDOOMED-SECRET AGENT.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01 - Unglued & Hugh Hardie - This Time Around.flac' to '/home/jelle/Music/DARK, ROLLER/01 - Unglued & Hugh Hardie - This Time Around.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/2 Planet 9.flac' to '/home/jelle/Music/DARK, ROLLER/2 Planet 9.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01_rueben_and_tyr_kohout_and_flowanastasia_-_stereotype.flac' to '/home/jelle/Music/DARK, ROLLER/01_rueben_and_tyr_kohout_and_flowanastasia_-_stereotype.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/02. Break, DLR - City Slickers (Skeptical Remix).flac' to '/home/jelle/Music/DARK, ROLLER/02. Break, DLR - City Slickers (Skeptical Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Fluidity - Girl You Know VIP.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/09. Auris - In A Different Headspace.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01 Deadline Day.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Molecular & SMG - Turn The Lights Down.mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01 - Spooked.flac' to '/home/jelle/Music/DARK, ROLLER/01 - Spooked.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. Rider Shafique, Business As Usual - World In Trouble.flac' to '/home/jelle/Music/DARK, ROLLER/01. Rider Shafique, Business As Usual - World In Trouble.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/03-visla_gino-violence-mkd.mp3'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/18. Klinical & Waeys - Framed.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/LSB, Workforce - Annotations - 08 Tripped - Workforce Remix.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/10. Koherent - Mercurial.flac' to '/home/jelle/Music/DARK, ROLLER/10. Koherent - Mercurial.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/1-18 Benny L & Shimon - Sharks.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Zoro, Addicted - Badness (Break Remix).flac' to '/home/jelle/Music/DARK, ROLLER/Zoro, Addicted - Badness (Break Remix).flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Chrome - Simula, Particle (Original Mix) 174.mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Halogenix-Velvet EP-01-Blej.flac' to '/home/jelle/Music/DARK, ROLLER/Halogenix-Velvet EP-01-Blej.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/04. Amoss & Molecular - Effortless.flac' to '/home/jelle/Music/DARK, ROLLER/04. Amoss & Molecular - Effortless.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/02. Serum, Bladerunner - Warriors.flac' to '/home/jelle/Music/DARK, ROLLER/02. Serum, Bladerunner - Warriors.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01-l_side_mc_gq-deep_in_the_trenches-mkd.mp3' to '/home/jelle/Music/DARK, ROLLER/01-l_side_mc_gq-deep_in_the_trenches-mkd.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/04-amoss-twitch.flac' to '/home/jelle/Music/DARK, ROLLER/04-amoss-twitch.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/03 - Monrroe - 247.flac' to '/home/jelle/Music/DARK, ROLLER/03 - Monrroe - 247.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/gyrofield - Fallen In Deep Trail Remix - www.electronicfresh.com.mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/03 Omnivore - Noisia, The UpBeats.flac' to '/home/jelle/Music/DARK, ROLLER/03 Omnivore - Noisia, The UpBeats.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Jam Thieves - Wicked.flac' to '/home/jelle/Music/DARK, ROLLER/Jam Thieves - Wicked.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/enta - Bit Death [www.slider.kz].mp3' to '/home/jelle/Music/DARK, ROLLER/enta - Bit Death [www.slider.kz].mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01 Cause & Effect.mp3' to '/home/jelle/Music/DARK, ROLLER/01 Cause & Effect.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02. Koherent & Azotix - Gutter.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Audiomission - Walk Over (Jappa remix) - 02 - Walk Over.mp3'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/8. Monty - Fixer.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. IAMDOOMED - Raver.flac' to '/home/jelle/Music/DARK, ROLLER/01. IAMDOOMED - Raver.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/20. Alibi, Sl8r - Framed.flac' to '/home/jelle/Music/DARK, ROLLER/20. Alibi, Sl8r - Framed.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01-monrroe-imprisoned-mkd.mp3' to '/home/jelle/Music/DARK, ROLLER/01-monrroe-imprisoned-mkd.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/03. Sisyphus.flac' to '/home/jelle/Music/DARK, ROLLER/03. Sisyphus.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Calibre - they want you - 06 - badger in forth.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Sustance, Duskee - SCUM.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/02. Trex - Sleep On It.flac' to '/home/jelle/Music/DARK, ROLLER/02. Trex - Sleep On It.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02. Operate & Rizzle - Azula.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/04 Deeper.mp3' to '/home/jelle/Music/DARK, ROLLER/04 Deeper.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. L-Side, MC GQ - Zaga Dan.flac' to '/home/jelle/Music/DARK, ROLLER/01. L-Side, MC GQ - Zaga Dan.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01-waeys-next_record.mp3' to '/home/jelle/Music/DARK, ROLLER/01-waeys-next_record.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/02-the_sauce-hypnotic-mkd.mp3' to '/home/jelle/Music/DARK, ROLLER/02-the_sauce-hypnotic-mkd.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/04-dotdashvsvisla-midnight_fishing-mkd.mp3'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Flava D - Here & Now - 09 - This Is A Roller M8.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Rockwell - Low Art (remixes) - 02 - Estranged (Bredren remix).flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/05 Grey Code - CD-01 - Actress.flac' to '/home/jelle/Music/DARK, ROLLER/05 Grey Code - CD-01 - Actress.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/02-benny_l-dr_no_(dj_randall_remix)-mkd.mp3' to '/home/jelle/Music/DARK, ROLLER/02-benny_l-dr_no_(dj_randall_remix)-mkd.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/10. Amoss - Flat Spots.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/07-dunk-servant_of_light_(original_mix).mp3' to '/home/jelle/Music/DARK, ROLLER/07-dunk-servant_of_light_(original_mix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Gest - The Foundation.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Harley D - Alien.mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Waeys - Still Turning EP - 01 - Blank Cycle.flac' to '/home/jelle/Music/DARK, ROLLER/Waeys - Still Turning EP - 01 - Blank Cycle.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02 Hoax - Noir.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Kleu - Keep Me from You.mp3' to '/home/jelle/Music/DARK, ROLLER/Kleu - Keep Me from You.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/11. Quartz - Strike Anywhere.flac' to '/home/jelle/Music/DARK, ROLLER/11. Quartz - Strike Anywhere.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/02-business_as_usual-died_out-mkd.mp3' to '/home/jelle/Music/DARK, ROLLER/02-business_as_usual-died_out-mkd.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Bredren - Obelisk.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/02 - Thing - Gandhi Dub.flac' to '/home/jelle/Music/DARK, ROLLER/02 - Thing - Gandhi Dub.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. GLXY - Rotor.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/06-azule-lover-mkd.mp3' to '/home/jelle/Music/DARK, ROLLER/06-azule-lover-mkd.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Hoax - Goose Chase.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Calyx - House Breaker.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/27. Break - Music Is Better.flac' to '/home/jelle/Music/DARK, ROLLER/27. Break - Music Is Better.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Release Me.flac' to '/home/jelle/Music/DARK, ROLLER/Release Me.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. Hydro, War - Malicious.flac' to '/home/jelle/Music/DARK, ROLLER/01. Hydro, War - Malicious.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01. Creatures, ZeroZero - Lost Ground.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01-satl-gljtch-mkd.mp3' to '/home/jelle/Music/DARK, ROLLER/01-satl-gljtch-mkd.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01 - The Samurai.flac' to '/home/jelle/Music/DARK, ROLLER/01 - The Samurai.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Circuits - Drench.flac' to '/home/jelle/Music/DARK, ROLLER/Circuits - Drench.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01-Vex - This Feeling.mp3'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01-ter3nce-lost_your_mind-mkd.mp3'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Strained (Koherent Remix) - Wingz.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Jakes - Blitz.flac' to '/home/jelle/Music/DARK, ROLLER/Jakes - Blitz.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Rockwell - Isolation Ritual - 01 - Vent.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Emperor - Thud & Blunder - 01 - Thud & Blunder.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/10 - Glm - Bristol Flavour.flac' to '/home/jelle/Music/DARK, ROLLER/10 - Glm - Bristol Flavour.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. Hoax - Crowd Control.wav' to '/home/jelle/Music/DARK, ROLLER/01. Hoax - Crowd Control.wav': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. Teej, Jappa, Mtek - Hooligan.flac' to '/home/jelle/Music/DARK, ROLLER/01. Teej, Jappa, Mtek - Hooligan.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/04. Hyroglifics - Dancefloor Friendly Club Track.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/16. Zero T - On the M.I.C (Original Mix).mp3' to '/home/jelle/Music/DARK, ROLLER/16. Zero T - On the M.I.C (Original Mix).mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/432. Rizzle - Mirage (Thread Remix).flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01 - Mr. Maverick.flac' to '/home/jelle/Music/DARK, ROLLER/01 - Mr. Maverick.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/NHS500-013-Urbandawn___Alibi-Caramel.wav' to '/home/jelle/Music/DARK, ROLLER/NHS500-013-Urbandawn___Alibi-Caramel.wav': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Kasra, Gardna, QZB - Spaceman QZB Remix - www.electronicfresh.com.mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/56 Anile - Watch The Clock.flac' to '/home/jelle/Music/DARK, ROLLER/56 Anile - Watch The Clock.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01 - Technimatic - Bristol Break remix.flac' to '/home/jelle/Music/DARK, ROLLER/01 - Technimatic - Bristol Break remix.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. Resslek - Games.flac' to '/home/jelle/Music/DARK, ROLLER/01. Resslek - Games.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. Phace, Submarine - GHETTOSHIT.flac' to '/home/jelle/Music/DARK, ROLLER/01. Phace, Submarine - GHETTOSHIT.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/16-manual_dnb--like_dis-oma.mp3'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/02. Bredren - Moldovan.flac' to '/home/jelle/Music/DARK, ROLLER/02. Bredren - Moldovan.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/9. Trinist - Do You Think.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/11. Winslow - Jazz Hands.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/FD - From the Ashes - 11 - Gorilla Glue.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/01. Ill Truth - Secrets.flac' to '/home/jelle/Music/DARK, ROLLER/01. Ill Truth - Secrets.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/2. Kasra - Funktional.mp3' to '/home/jelle/Music/DARK, ROLLER/2. Kasra - Funktional.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02. Lavance - Renegade.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/GEST - Scolopendra.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/07 Technimatic - True Believer.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/Lavance - New Energy Vol.3 - 18 Gangsta.flac' to '/home/jelle/Music/DARK, ROLLER/Lavance - New Energy Vol.3 - 18 Gangsta.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/14 - Gloom.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/01 - Contraband.mp3'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/05. Hugh Hardie - Followers.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/03. Waeys, Molecular - Strapped.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Hospitality 2016 - 12 - Whiney - Komodo.flac'
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/Sekkle.flac'
+mv: cannot move '/home/jelle/Music/DARK, ROLLER/DARK, ROLLER/The Voice Vip - Smg, Visla (Original Mix) 172.mp3' to '/home/jelle/Music/DARK, ROLLER/The Voice Vip - Smg, Visla (Original Mix) 172.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/DARK, ROLLER/02 Wormbait.flac'
+Not empty (conflicts?): /home/jelle/Music/DARK, ROLLER/DARK, ROLLER
+mv: cannot move '/home/jelle/Music/HS Hard House/HS Hard House/01 - Kettama - If U Want My Heart (Ft. KLP).flac' to '/home/jelle/Music/HS Hard House/01 - Kettama - If U Want My Heart (Ft. KLP).flac': Permission denied
+mv: not replacing '/home/jelle/Music/HS Hard House/01 R 2 ME.flac'
+mv: cannot move '/home/jelle/Music/HS Hard House/HS Hard House/Ewan McVicar & KETTAMA - The Miracle Makers.mp3' to '/home/jelle/Music/HS Hard House/Ewan McVicar & KETTAMA - The Miracle Makers.mp3': Permission denied
+mv: not replacing '/home/jelle/Music/HS Hard House/01 TWOSTEP.flac'
+mv: not replacing '/home/jelle/Music/HS Hard House/0114 - The Tide Former Tunnel version.flac'
+mv: not replacing '/home/jelle/Music/HS Hard House/01 Pretty Green Eyes (Sunset Ibiza mix).flac'
+mv: not replacing '/home/jelle/Music/HS Hard House/Clouds - Come With Me (On a Trip).flac'
+mv: cannot move "/home/jelle/Music/HS Hard House/HS Hard House/efesian - can't be stopped.flac" to "/home/jelle/Music/HS Hard House/efesian - can't be stopped.flac": Permission denied
+mv: not replacing '/home/jelle/Music/HS Hard House/01 - Want My Love.flac'
+mv: not replacing '/home/jelle/Music/HS Hard House/KETTAMA, Interplanetary Criminal - Yosemite.flac'
+mv: cannot move '/home/jelle/Music/HS Hard House/HS Hard House/Riordan - Bring Me Down.mp3' to '/home/jelle/Music/HS Hard House/Riordan - Bring Me Down.mp3': Permission denied
+mv: cannot move '/home/jelle/Music/HS Hard House/HS Hard House/01 5AM at Bagleys.flac' to '/home/jelle/Music/HS Hard House/01 5AM at Bagleys.flac': Permission denied
+mv: not replacing '/home/jelle/Music/HS Hard House/01 Raito - Blood Rave.opus'
+mv: cannot move '/home/jelle/Music/HS Hard House/HS Hard House/01 - DJ Heartstring - Staring Into The Sun.flac' to '/home/jelle/Music/HS Hard House/01 - DJ Heartstring - Staring Into The Sun.flac': Permission denied
+mv: cannot move '/home/jelle/Music/HS Hard House/HS Hard House/Hannah Laing - 4am In A Rave (feat. rhys from the sticks).mp3.192k.opus' to '/home/jelle/Music/HS Hard House/Hannah Laing - 4am In A Rave (feat. rhys from the sticks).mp3.192k.opus': Permission denied
+Not empty (conflicts?): /home/jelle/Music/HS Hard House/HS Hard House
+mv: not replacing '/home/jelle/Music/DnB Jump-up & Dancefloor 22-24/WAV -Voyager VIP - matzet - WAV.wav'
+mv: cannot move '/home/jelle/Music/DnB Jump-up & Dancefloor 22-24/DnB Jump-up & Dancefloor 22-24/01 - AC13 - Visions.flac' to '/home/jelle/Music/DnB Jump-up & Dancefloor 22-24/01 - AC13 - Visions.flac': Permission denied
+mv: cannot move '/home/jelle/Music/DnB Jump-up & Dancefloor 22-24/DnB Jump-up & Dancefloor 22-24/Cadence (VIP) - Metrik feat. Reija Lee.flac' to '/home/jelle/Music/DnB Jump-up & Dancefloor 22-24/Cadence (VIP) - Metrik feat. Reija Lee.flac': Permission denied
+mv: not replacing '/home/jelle/Music/DnB Jump-up & Dancefloor 22-24/13. CaitC & Christina Harrison - Feel.flac'
+mv: not replacing '/home/jelle/Music/DnB Jump-up & Dancefloor 22-24/06 Let You Go (Sigma remix) feat. Kareen Lomax.flac'
+Not empty (conflicts?): /home/jelle/Music/DnB Jump-up & Dancefloor 22-24/DnB Jump-up & Dancefloor 22-24
